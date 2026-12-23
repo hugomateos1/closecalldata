@@ -1,0 +1,73 @@
+# Baseline fingerprints (aggregates only) | db: data/db/tennis.db | made: 2026-12-23 22:56
+
+## Row counts (table/view)
+table	aces_hard_events_pooled	10
+table	aces_paris_vs_hard_by_year	22
+table	altitude_by_year	147
+table	altitude_vs_serve	14
+table	edition_weather	135
+table	elo	142654
+table	elo_long	143044
+table	elo_long_v1	143044
+table	elo_period_2026	15
+table	elo_ranking_snapshots	960
+table	event_venues	22
+table	finals_cpi	14
+table	finals_raw_by_edition	12
+table	finals_serve_by_edition	11
+table	finals_servers_players	85
+table	finals_servers_summary	2
+table	indoor_hard_event_profile	160
+table	masters_service_games_held	102
+table	matches	71522
+table	paris_characteristics_by_year	297
+table	paris_court_speed_outcomes	11
+table	paris_cpi	20
+table	paris_extra_by_year	297
+table	paris_extra_pooled	18
+table	paris_vs_hard_by_year	12
+table	paris_vs_indoor_by_year	12
+table	paris_vs_indoor_hard_peers	20
+table	paris_vs_tour_pooled	9
+table	player_compare_by_year	135
+table	player_compare_pooled	18
+table	player_compare_results	5
+table	player_hard_events	10
+table	player_paris_by_year	15
+table	player_season_cards	455
+table	player_season_vs_paris	180
+table	player_season_vs_paris_pooled	6
+table	player_third_set_sequence_2026	11
+table	player_three_set_matches	14
+table	players	1683
+table	serve_advantage_by_year	147
+table	serve_advantage_indoor_hard	16
+table	serve_advantage_pooled	14
+table	serve_raw_all_events	66
+table	serve_raw_by_event	14
+table	tournaments	14
+table	weather_vs_serve	123
+view	serve_obs	138118
+view	server_rows	138118
+
+## elo_long aggregates
+sum_elo_after	226965007.216908
+sum_elo_before	226965026.064252
+sum_expected	71522.000000
+method	Elo v2: overall rating + surface offset (k_surf=10), start 1450, K=40 first 30 matches then 20, scale 400; probabilities calibrated with slope 0.892 fitted on 2005-2018
+v1_sum_elo_after	227787835.207042
+log_loss_v2_calibrated_2005-2018	0.59129820	n=37600
+log_loss_v2_raw_2005-2018	0.59234744	n=37600
+log_loss_v2_calibrated_2019-2026	0.62290645	n=19457
+log_loss_v2_raw_2019-2026	0.62551279	n=19457
+calibration_slope_refit	0.89176567
+matches_sum_match_id	2557734003
+matches_by_year_count_hash	143941447
+players_count	1683
+
+## Verification after speed-up (sandbox copy, same raw data as its reference run; aggregates only)
+Reference = unmodified code. Content hash of each table (all columns except computed_on) identical after every change.
+03+05 tables hashed: matches, tournaments, elo_long, elo_long_v1, players, elo_ranking_snapshots, elo_period_2026 -> identical
+04 run 1 (network) vs run 2 (cache): 46 tables, all identical
+Seconds: 03 8.7->3.7 | 05 64.5->17.4 | 04 ~183 incl. network (36.7 excl.) -> 36.4 cached | 07 49.5 (unchanged)
+Note: this file's counts above come from the real tennis.db (23/11/2026, matches=71522). Raw files are newer (23/12/2026): a rerun gives matches=71561.
