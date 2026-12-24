@@ -1,4 +1,6 @@
-# tennis-conditions
+# CloseCallData
+
+Repository: `closecalldata`.
 
 A relational database of ATP tournament conditions (altitude, weather, ball, estimated court speed, player workload) joined with match results, to study how players perform under different conditions.
 
@@ -16,7 +18,7 @@ A database of the **conditions at each ATP tournament** (altitude, weather, ball
 
 ## Status
 
-Phase 1 (matches and expected performance) is done: the match database, a surface-adjusted Elo rating and ranking views are built. Phase 2 has started with a player-adjusted measure of how serve-friendly each tournament is. Venues, altitude, weather and balls come next. This README is updated with each phase.
+Phase 1 (matches and expected performance) is done: the match database, a surface-adjusted Elo rating and ranking views are built. Phase 2 has started with a player-adjusted measure of how serve-friendly each tournament is. Venues, altitude, weather and balls come next. The database holds 71,561 ATP main-draw matches (2000-2026, TML files downloaded on 23/12/2026). This README is updated with each phase.
 
 ## Scope
 
@@ -45,6 +47,8 @@ Results can be grouped by tournament, court conditions, season, surface or playe
 - Evaluation uses a time split: parameters were chosen on 2005-2018 and checked on 2019-2026, with log loss, Brier score and calibration tables. Variants that did not help (tournament-level weights, inactivity effects, a capped upset term, other scale constants) were not adopted.
 - Limits: only ATP main-draw matches are in the data, so a player's Challenger, qualifying, Davis Cup and Olympic results are not reflected; a player coming through the Challengers enters with no history.
 
+**Elo ranking.** The first snapshot is dated 15/11/2026 and labelled "after the 2026 ATP Finals". A player is listed with at least 15 matches in total, at least 15 in the last 52 weeks and a last tournament no more than 182 days before the date. Each player's rank range comes from 100 model variants (5th to 95th percentile); it is a spread across variants, not a confidence interval. Elo ratings are ours, not the official ATP ranking, and not a prediction.
+
 **Serve advantage by tournament.** For every service game, the number of service points the server should win is estimated from how that server and that returner perform at other events on the same surface and roof (within one year of the match, never using the event being measured). A tournament's value is how far servers beat or fall short of that expectation, in percentage points of service points, with a bootstrap interval over matches.
 
 - It describes how serve-friendly a tournament is relative to the rest of the tour. It is not court speed on its own: surface, altitude, heat, ball and roof all push the number, and the data cannot separate them.
@@ -72,7 +76,7 @@ This project is not affiliated with the ATP, the ITF or any tournament.
 ## Structure
 
 ```
-tennis-conditions/
+closecalldata/
 ├── data/
 │   ├── raw/          # downloaded files, untouched (not published)
 │   ├── own/          # my own tables: tournaments, venues, balls, notes (with source and date)
@@ -83,7 +87,6 @@ tennis-conditions/
 └── README.md
 ```
 
-## Data model (summary)
 ## Data model (summary)
 
 Built so far: `matches`, `tournaments`, `players`, `elo_long`, and derived aggregate tables: `serve_advantage_by_year`, `serve_advantage_pooled`, `elo_ranking_snapshots` and `player_season_cards`.

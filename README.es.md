@@ -1,4 +1,6 @@
-# tennis-conditions
+# CloseCallData
+
+Repositorio: `closecalldata`.
 
 Una base de datos relacional de las condiciones de los torneos ATP (altitud, clima, bola, velocidad estimada de la pista, carga de partidos de los jugadores) cruzada con los resultados, para estudiar cómo rinden los jugadores en distintas condiciones.
 
@@ -16,7 +18,7 @@ Una base de datos de las **condiciones de cada torneo ATP** (altitud, clima, bol
 
 ## Estado
 
-La Fase 1 (partidos y rendimiento esperado) está terminada: la base de datos de partidos, un Elo ajustado por superficie y las vistas de ranking ya están construidos. La Fase 2 ha empezado con una medida, ajustada por jugador, de cuánto favorece cada torneo al saque. Sedes, altitud, clima y bolas vienen después. Este README se actualiza con cada fase.
+La Fase 1 (partidos y rendimiento esperado) está terminada: la base de datos de partidos, un Elo ajustado por superficie y las vistas de ranking ya están construidos. La Fase 2 ha empezado con una medida, ajustada por jugador, de cuánto favorece cada torneo al saque. Sedes, altitud, clima y bolas vienen después. La base de datos contiene 71.561 partidos del cuadro principal de la ATP (2000-2026, archivos de TML descargados el 23/12/2026). Este README se actualiza con cada fase.
 
 ## Alcance
 
@@ -45,6 +47,8 @@ Los resultados se pueden agrupar por torneo, condiciones de pista, temporada, su
 - La evaluación usa una separación temporal: los parámetros se eligieron con 2005-2018 y se comprobaron con 2019-2026, con log loss, puntuación de Brier y tablas de calibración. Las variantes que no mejoraron (pesos por nivel de torneo, efectos de inactividad, un tope a las sorpresas, otras constantes de escala) no se adoptaron.
 - Límites: en los datos solo hay partidos del cuadro principal ATP, así que no se reflejan los resultados de Challenger, clasificación, Davis Cup ni Juegos Olímpicos; un jugador que llega desde los Challengers entra sin historial.
 
+**Ranking Elo.** La primera instantánea tiene fecha 15/11/2026 y la etiqueta "tras las ATP Finals 2026". Un jugador aparece si tiene al menos 15 partidos en total, al menos 15 en las últimas 52 semanas y su último torneo fue como mucho 182 días antes de esa fecha. El rango de posición de cada jugador sale de 100 variantes del modelo (percentiles 5 a 95); es una dispersión entre variantes, no un intervalo de confianza. Los ratings Elo son nuestros, no el ranking oficial de la ATP, y no son un pronóstico.
+
 **Ventaja al saque por torneo.** Para cada juego de servicio se estima cuántos puntos de saque debería ganar el sacador según cómo rinden ese sacador y ese restador en otros torneos de la misma superficie y cubierta (a menos de un año del partido, sin usar nunca el torneo que se mide). El valor de un torneo es cuánto superan o no alcanzan los sacadores esa expectativa, en puntos porcentuales de puntos de saque, con un intervalo por bootstrap sobre los partidos.
 
 - Describe cuánto favorece un torneo al saque respecto al resto del circuito. No es velocidad de pista por sí sola: la superficie, la altitud, el calor, la bola y la cubierta influyen en la cifra, y los datos no pueden separarlos.
@@ -72,7 +76,7 @@ Este proyecto no está afiliado a la ATP, a la ITF ni a ningún torneo.
 ## Estructura
 
 ```
-tennis-conditions/
+closecalldata/
 ├── data/
 │   ├── raw/          # archivos descargados, sin tocar (no se publican)
 │   ├── own/          # tablas propias: torneos, sedes, bolas, notas (con fuente y fecha)
@@ -83,7 +87,6 @@ tennis-conditions/
 └── README.md
 ```
 
-## Modelo de datos (resumen)
 ## Modelo de datos (resumen)
 
 Construidas hasta ahora: `matches`, `tournaments`, `players`, `elo_long` y tablas agregadas derivadas: `serve_advantage_by_year`, `serve_advantage_pooled`, `elo_ranking_snapshots` y `player_season_cards`.
