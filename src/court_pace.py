@@ -72,14 +72,14 @@ def update_court_pace(path=CSV_PATH):
 def load_court_pace(db_path, path=CSV_PATH):
     """Load the values into a copy of the database.
 
-    paris_cpi and finals_cpi become views of court_pace, so notebooks 04 and 07
-    can still use those names without keeping a second copy of the values.
+    finals_cpi becomes a view of court_pace, so notebooks 04 and 07 can still
+    use that name without keeping a second copy of the values.
     """
     table = pd.read_csv(path, dtype={"event_no": str})
     con = sqlite3.connect(require_copy(db_path))
     try:
         table.to_sql("court_pace", con, if_exists="replace", index=False)
-        for name, event_no in [("paris_cpi", "352"), ("finals_cpi", "605")]:
+        for name, event_no in [("finals_cpi", "605")]:
             kind = con.execute("SELECT type FROM sqlite_master WHERE name = ?", (name,)).fetchone()
             if kind:
                 con.execute(f"DROP {kind[0]} {name}")

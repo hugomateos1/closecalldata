@@ -18,7 +18,7 @@ A database of the **conditions at each ATP tournament** (altitude, weather, ball
 
 ## Status
 
-Phase 1 (matches and expected performance) is done: the match database, a surface-adjusted Elo rating and ranking views are built. Phase 2 has started with a player-adjusted measure of how serve-friendly each tournament is. Venues, altitude, weather and balls come next. The database holds 71,561 ATP main-draw matches (2000-2026, TML files downloaded on 23/12/2026). This README is updated with each phase.
+Phase 1 (matches and expected performance) is done: the match database, a surface-adjusted Elo rating and ranking views are built. Phase 2 has started with a player-adjusted measure of how serve-friendly each tournament is. Venues, altitude, weather and balls come next. The database holds 71,561 ATP main-draw matches (2000-2026, TML files downloaded on 25/12/2026). This README is updated with each phase.
 
 ## Scope
 
@@ -81,9 +81,9 @@ closecalldata/
 │   ├── raw/          # downloaded files, untouched (not published)
 │   ├── own/          # my own tables: tournaments, venues, balls, notes (with source and date)
 │   └── db/           # SQLite database (not published)
-├── notebooks/        # exploration, cleaning, SQL, Elo, form and charts
+├── notebooks/        # SQL analysis, Elo, form and charts
 ├── charts/           # aggregate charts, added after review
-├── src/              # scripts (planned)
+├── src/              # weekly pipeline: python src/run_weekly.py
 └── README.md
 ```
 

@@ -18,7 +18,7 @@ Una base de datos de las **condiciones de cada torneo ATP** (altitud, clima, bol
 
 ## Estado
 
-La Fase 1 (partidos y rendimiento esperado) está terminada: la base de datos de partidos, un Elo ajustado por superficie y las vistas de ranking ya están construidos. La Fase 2 ha empezado con una medida, ajustada por jugador, de cuánto favorece cada torneo al saque. Sedes, altitud, clima y bolas vienen después. La base de datos contiene 71.561 partidos del cuadro principal de la ATP (2000-2026, archivos de TML descargados el 23/12/2026). Este README se actualiza con cada fase.
+La Fase 1 (partidos y rendimiento esperado) está terminada: la base de datos de partidos, un Elo ajustado por superficie y las vistas de ranking ya están construidos. La Fase 2 ha empezado con una medida, ajustada por jugador, de cuánto favorece cada torneo al saque. Sedes, altitud, clima y bolas vienen después. La base de datos contiene 71.561 partidos del cuadro principal de la ATP (2000-2026, archivos de TML descargados el 25/12/2026). Este README se actualiza con cada fase.
 
 ## Alcance
 
@@ -81,9 +81,9 @@ closecalldata/
 │   ├── raw/          # archivos descargados, sin tocar (no se publican)
 │   ├── own/          # tablas propias: torneos, sedes, bolas, notas (con fuente y fecha)
 │   └── db/           # base de datos SQLite (no se publica)
-├── notebooks/        # exploración, limpieza, SQL, Elo, forma y gráficos
+├── notebooks/        # análisis SQL, Elo, forma y gráficos
 ├── charts/           # gráficos agregados, se añaden tras revisarlos
-├── src/              # scripts (previstos)
+├── src/              # proceso semanal: python src/run_weekly.py
 └── README.md
 ```
 
