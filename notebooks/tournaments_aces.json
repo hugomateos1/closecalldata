@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "title": "Aces per set by tournament, 2015-2026",
+  "snapshot_date": "2026-12-25",
+  "source": "Calculated from TennisMyLife match data",
+  "licence": "Derived aggregate; non-commercial, see data/Sources.md",
+  "credit": "Data source: TennisMyLife — https://stats.tennismylife.org",
+  "n_rows": 14,
+  "columns": [
+   "matches",
+   "sets",
+   "aces_per_set",
+   "ace_excess_per_set",
+   "ci_low",
+   "ci_high",
+   "name"
+  ]
+ },
+ "rows": [
+  {
+   "matches": 737,
+   "sets": 1750,
+   "aces_per_set": 4.37,
+   "ace_excess_per_set": 0.93,
+   "ci_low": 0.81,
+   "ci_high": 1.05,
+   "name": "Madrid Masters"
+  },
+  {
+   "matches": 595,
+   "sets": 1419,
+   "aces_per_set": 5.98,
+   "ace_excess_per_set": -0.03,
+   "ci_low": -0.18,
+   "ci_high": 0.15,
+   "name": "Paris Masters"
+  },
+  {
+   "matches": 1011,
+   "sets": 2397,
+   "aces_per_set": 5.1,
+   "ace_excess_per_set": -0.45,
+   "ci_low": -0.58,
+   "ci_high": -0.32,
+   "name": "Miami Masters"
+  },
+  {
+   "matches": 1009,
+   "sets": 2357,
+   "aces_per_set": 4.4,
+   "ace_excess_per_set": -1.14,
+   "ci_low": -1.23,
+   "ci_high": -1.03,
+   "name": "Indian Wells Masters"
+  },
+  {
+   "matches": 586,
+   "sets": 1389,
+   "aces_per_set": 2.75,
+   "ace_excess_per_set": -0.69,
+   "ci_low": -0.79,
+   "ci_high": -0.58,
+   "name": "Monte Carlo"
+  },
+  {
+   "matches": 793,
+   "sets": 1862,
+   "aces_per_set": 3.52,
+   "ace_excess_per_set": 0.08,
+   "ci_low": -0.03,
+   "ci_high": 0.19,
+   "name": "Rome Masters"
+  },
+  {
+   "matches": 654,
+   "sets": 1541,
+   "aces_per_set": 5.43,
+   "ace_excess_per_set": -0.29,
+   "ci_low": -0.44,
+   "ci_high": -0.14,
+   "name": "Canada Masters"
+  },
+  {
+   "matches": 712,
+   "sets": 1690,
+   "aces_per_set": 6.09,
+   "ace_excess_per_set": 0.28,
+   "ci_low": 0.12,
+   "ci_high": 0.44,
+   "name": "Cincinnati Masters"
+  },
+  {
+   "matches": 632,
+   "sets": 1491,
+   "aces_per_set": 5.97,
+   "ace_excess_per_set": 0.52,
+   "ci_low": 0.35,
+   "ci_high": 0.67,
+   "name": "Shanghai Masters"
+  },
+  {
+   "matches": 1470,
+   "sets": 5441,
+   "aces_per_set": 3.45,
+   "ace_excess_per_set": 0.04,
+   "ci_low": -0.03,
+   "ci_high": 0.11,
+   "name": "Roland Garros"
+  },
+  {
+   "matches": 1351,
+   "sets": 5049,
+   "aces_per_set": 5.8,
+   "ace_excess_per_set": -0.72,
+   "ci_low": -0.83,
+   "ci_high": -0.61,
+   "name": "Wimbledon"
+  },
+  {
+   "matches": 1434,
+   "sets": 5364,
+   "aces_per_set": 5.13,
+   "ace_excess_per_set": -0.24,
+   "ci_low": -0.32,
+   "ci_high": -0.16,
+   "name": "US Open"
+  },
+  {
+   "matches": 1466,
+   "sets": 5483,
+   "aces_per_set": 5.73,
+   "ace_excess_per_set": 0.42,
+   "ci_low": 0.33,
+   "ci_high": 0.51,
+   "name": "Australian Open"
+  },
+  {
+   "matches": 178,
+   "sets": 414,
+   "aces_per_set": 6.29,
+   "ace_excess_per_set": 0.62,
+   "ci_low": 0.26,
+   "ci_high": 0.96,
+   "name": "ATP Finals"
+  }
+ ]
+}

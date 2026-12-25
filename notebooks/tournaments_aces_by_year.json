@@ -1,0 +1,1492 @@
+{
+ "meta": {
+  "title": "Aces per set by tournament and year",
+  "snapshot_date": "2026-12-25",
+  "source": "Calculated from TennisMyLife match data",
+  "licence": "Derived aggregate; non-commercial, see data/Sources.md",
+  "credit": "Data source: TennisMyLife — https://stats.tennismylife.org",
+  "n_rows": 147,
+  "columns": [
+   "file_year",
+   "matches",
+   "sets",
+   "aces_per_set",
+   "ace_excess_per_set",
+   "ci_low",
+   "ci_high",
+   "name"
+  ]
+ },
+ "rows": [
+  {
+   "file_year": 2015,
+   "matches": 53,
+   "sets": 126,
+   "aces_per_set": 4.8,
+   "ace_excess_per_set": 0.81,
+   "ci_low": 0.32,
+   "ci_high": 1.32,
+   "name": "Madrid Masters"
+  },
+  {
+   "file_year": 2016,
+   "matches": 55,
+   "sets": 135,
+   "aces_per_set": 4.56,
+   "ace_excess_per_set": 0.75,
+   "ci_low": 0.35,
+   "ci_high": 1.12,
+   "name": "Madrid Masters"
+  },
+  {
+   "file_year": 2017,
+   "matches": 53,
+   "sets": 126,
+   "aces_per_set": 4.89,
+   "ace_excess_per_set": 1.09,
+   "ci_low": 0.7,
+   "ci_high": 1.51,
+   "name": "Madrid Masters"
+  },
+  {
+   "file_year": 2018,
+   "matches": 55,
+   "sets": 129,
+   "aces_per_set": 4.67,
+   "ace_excess_per_set": 1.0,
+   "ci_low": 0.54,
+   "ci_high": 1.5,
+   "name": "Madrid Masters"
+  },
+  {
+   "file_year": 2019,
+   "matches": 53,
+   "sets": 127,
+   "aces_per_set": 3.59,
+   "ace_excess_per_set": 0.5,
+   "ci_low": 0.07,
+   "ci_high": 0.93,
+   "name": "Madrid Masters"
+  },
+  {
+   "file_year": 2021,
+   "matches": 53,
+   "sets": 128,
+   "aces_per_set": 4.41,
+   "ace_excess_per_set": 1.13,
+   "ci_low": 0.7,
+   "ci_high": 1.62,
+   "name": "Madrid Masters"
+  },
+  {
+   "file_year": 2022,
+   "matches": 53,
+   "sets": 127,
+   "aces_per_set": 4.43,
+   "ace_excess_per_set": 1.32,
+   "ci_low": 0.83,
+   "ci_high": 1.81,
+   "name": "Madrid Masters"
+  },
+  {
+   "file_year": 2023,
+   "matches": 94,
+   "sets": 228,
+   "aces_per_set": 4.65,
+   "ace_excess_per_set": 1.38,
+   "ci_low": 1.03,
+   "ci_high": 1.79,
+   "name": "Madrid Masters"
+  },
+  {
+   "file_year": 2024,
+   "matches": 91,
+   "sets": 219,
+   "aces_per_set": 3.68,
+   "ace_excess_per_set": 0.34,
+   "ci_low": 0.04,
+   "ci_high": 0.64,
+   "name": "Madrid Masters"
+  },
+  {
+   "file_year": 2025,
+   "matches": 86,
+   "sets": 199,
+   "aces_per_set": 4.24,
+   "ace_excess_per_set": 0.77,
+   "ci_low": 0.4,
+   "ci_high": 1.09,
+   "name": "Madrid Masters"
+  },
+  {
+   "file_year": 2026,
+   "matches": 91,
+   "sets": 206,
+   "aces_per_set": 4.45,
+   "ace_excess_per_set": 1.14,
+   "ci_low": 0.71,
+   "ci_high": 1.54,
+   "name": "Madrid Masters"
+  },
+  {
+   "file_year": 2015,
+   "matches": 46,
+   "sets": 109,
+   "aces_per_set": 5.52,
+   "ace_excess_per_set": -0.2,
+   "ci_low": -0.71,
+   "ci_high": 0.33,
+   "name": "Paris Masters"
+  },
+  {
+   "file_year": 2016,
+   "matches": 44,
+   "sets": 103,
+   "aces_per_set": 6.67,
+   "ace_excess_per_set": 0.58,
+   "ci_low": -0.05,
+   "ci_high": 1.19,
+   "name": "Paris Masters"
+  },
+  {
+   "file_year": 2017,
+   "matches": 46,
+   "sets": 110,
+   "aces_per_set": 6.25,
+   "ace_excess_per_set": 0.06,
+   "ci_low": -0.49,
+   "ci_high": 0.63,
+   "name": "Paris Masters"
+  },
+  {
+   "file_year": 2018,
+   "matches": 42,
+   "sets": 97,
+   "aces_per_set": 5.93,
+   "ace_excess_per_set": -0.17,
+   "ci_low": -0.69,
+   "ci_high": 0.35,
+   "name": "Paris Masters"
+  },
+  {
+   "file_year": 2019,
+   "matches": 45,
+   "sets": 105,
+   "aces_per_set": 6.34,
+   "ace_excess_per_set": 0.39,
+   "ci_low": -0.25,
+   "ci_high": 1.03,
+   "name": "Paris Masters"
+  },
+  {
+   "file_year": 2020,
+   "matches": 52,
+   "sets": 127,
+   "aces_per_set": 6.02,
+   "ace_excess_per_set": 0.58,
+   "ci_low": 0.1,
+   "ci_high": 1.07,
+   "name": "Paris Masters"
+  },
+  {
+   "file_year": 2021,
+   "matches": 53,
+   "sets": 131,
+   "aces_per_set": 5.27,
+   "ace_excess_per_set": -0.14,
+   "ci_low": -0.63,
+   "ci_high": 0.33,
+   "name": "Paris Masters"
+  },
+  {
+   "file_year": 2022,
+   "matches": 54,
+   "sets": 126,
+   "aces_per_set": 5.1,
+   "ace_excess_per_set": -0.3,
+   "ci_low": -0.78,
+   "ci_high": 0.18,
+   "name": "Paris Masters"
+  },
+  {
+   "file_year": 2023,
+   "matches": 53,
+   "sets": 131,
+   "aces_per_set": 5.74,
+   "ace_excess_per_set": -0.44,
+   "ci_low": -0.9,
+   "ci_high": -0.01,
+   "name": "Paris Masters"
+  },
+  {
+   "file_year": 2024,
+   "matches": 54,
+   "sets": 129,
+   "aces_per_set": 6.53,
+   "ace_excess_per_set": 0.01,
+   "ci_low": -0.43,
+   "ci_high": 0.54,
+   "name": "Paris Masters"
+  },
+  {
+   "file_year": 2025,
+   "matches": 54,
+   "sets": 127,
+   "aces_per_set": 5.17,
+   "ace_excess_per_set": -1.21,
+   "ci_low": -1.77,
+   "ci_high": -0.69,
+   "name": "Paris Masters"
+  },
+  {
+   "file_year": 2026,
+   "matches": 52,
+   "sets": 124,
+   "aces_per_set": 7.44,
+   "ace_excess_per_set": 0.69,
+   "ci_low": 0.07,
+   "ci_high": 1.29,
+   "name": "Paris Masters"
+  },
+  {
+   "file_year": 2015,
+   "matches": 92,
+   "sets": 225,
+   "aces_per_set": 4.2,
+   "ace_excess_per_set": -1.26,
+   "ci_low": -1.63,
+   "ci_high": -0.85,
+   "name": "Miami Masters"
+  },
+  {
+   "file_year": 2016,
+   "matches": 89,
+   "sets": 206,
+   "aces_per_set": 4.68,
+   "ace_excess_per_set": -0.54,
+   "ci_low": -0.91,
+   "ci_high": -0.21,
+   "name": "Miami Masters"
+  },
+  {
+   "file_year": 2017,
+   "matches": 91,
+   "sets": 216,
+   "aces_per_set": 4.22,
+   "ace_excess_per_set": -1.39,
+   "ci_low": -1.75,
+   "ci_high": -1.05,
+   "name": "Miami Masters"
+  },
+  {
+   "file_year": 2018,
+   "matches": 95,
+   "sets": 224,
+   "aces_per_set": 4.47,
+   "ace_excess_per_set": -1.71,
+   "ci_low": -2.08,
+   "ci_high": -1.31,
+   "name": "Miami Masters"
+  },
+  {
+   "file_year": 2019,
+   "matches": 91,
+   "sets": 217,
+   "aces_per_set": 5.14,
+   "ace_excess_per_set": -1.01,
+   "ci_low": -1.33,
+   "ci_high": -0.65,
+   "name": "Miami Masters"
+  },
+  {
+   "file_year": 2021,
+   "matches": 92,
+   "sets": 219,
+   "aces_per_set": 4.55,
+   "ace_excess_per_set": -0.85,
+   "ci_low": -1.14,
+   "ci_high": -0.54,
+   "name": "Miami Masters"
+  },
+  {
+   "file_year": 2022,
+   "matches": 92,
+   "sets": 214,
+   "aces_per_set": 4.43,
+   "ace_excess_per_set": -0.68,
+   "ci_low": -1.02,
+   "ci_high": -0.32,
+   "name": "Miami Masters"
+  },
+  {
+   "file_year": 2023,
+   "matches": 89,
+   "sets": 208,
+   "aces_per_set": 5.7,
+   "ace_excess_per_set": 0.55,
+   "ci_low": 0.21,
+   "ci_high": 0.9,
+   "name": "Miami Masters"
+  },
+  {
+   "file_year": 2024,
+   "matches": 94,
+   "sets": 218,
+   "aces_per_set": 5.69,
+   "ace_excess_per_set": 0.43,
+   "ci_low": 0.0,
+   "ci_high": 0.91,
+   "name": "Miami Masters"
+  },
+  {
+   "file_year": 2025,
+   "matches": 92,
+   "sets": 225,
+   "aces_per_set": 6.47,
+   "ace_excess_per_set": 0.7,
+   "ci_low": 0.33,
+   "ci_high": 1.09,
+   "name": "Miami Masters"
+  },
+  {
+   "file_year": 2026,
+   "matches": 94,
+   "sets": 225,
+   "aces_per_set": 6.52,
+   "ace_excess_per_set": 0.78,
+   "ci_low": 0.41,
+   "ci_high": 1.19,
+   "name": "Miami Masters"
+  },
+  {
+   "file_year": 2015,
+   "matches": 91,
+   "sets": 213,
+   "aces_per_set": 5.0,
+   "ace_excess_per_set": -0.53,
+   "ci_low": -0.89,
+   "ci_high": -0.21,
+   "name": "Indian Wells Masters"
+  },
+  {
+   "file_year": 2016,
+   "matches": 92,
+   "sets": 213,
+   "aces_per_set": 4.07,
+   "ace_excess_per_set": -1.55,
+   "ci_low": -1.9,
+   "ci_high": -1.16,
+   "name": "Indian Wells Masters"
+  },
+  {
+   "file_year": 2017,
+   "matches": 91,
+   "sets": 215,
+   "aces_per_set": 4.58,
+   "ace_excess_per_set": -0.78,
+   "ci_low": -1.16,
+   "ci_high": -0.48,
+   "name": "Indian Wells Masters"
+  },
+  {
+   "file_year": 2018,
+   "matches": 91,
+   "sets": 222,
+   "aces_per_set": 4.74,
+   "ace_excess_per_set": -1.1,
+   "ci_low": -1.44,
+   "ci_high": -0.74,
+   "name": "Indian Wells Masters"
+  },
+  {
+   "file_year": 2019,
+   "matches": 91,
+   "sets": 208,
+   "aces_per_set": 4.19,
+   "ace_excess_per_set": -1.57,
+   "ci_low": -1.91,
+   "ci_high": -1.24,
+   "name": "Indian Wells Masters"
+  },
+  {
+   "file_year": 2021,
+   "matches": 93,
+   "sets": 215,
+   "aces_per_set": 3.63,
+   "ace_excess_per_set": -1.58,
+   "ci_low": -1.85,
+   "ci_high": -1.3,
+   "name": "Indian Wells Masters"
+  },
+  {
+   "file_year": 2022,
+   "matches": 93,
+   "sets": 220,
+   "aces_per_set": 4.62,
+   "ace_excess_per_set": -1.16,
+   "ci_low": -1.52,
+   "ci_high": -0.81,
+   "name": "Indian Wells Masters"
+  },
+  {
+   "file_year": 2023,
+   "matches": 91,
+   "sets": 205,
+   "aces_per_set": 4.33,
+   "ace_excess_per_set": -0.91,
+   "ci_low": -1.24,
+   "ci_high": -0.58,
+   "name": "Indian Wells Masters"
+  },
+  {
+   "file_year": 2024,
+   "matches": 93,
+   "sets": 215,
+   "aces_per_set": 4.05,
+   "ace_excess_per_set": -1.18,
+   "ci_low": -1.48,
+   "ci_high": -0.88,
+   "name": "Indian Wells Masters"
+  },
+  {
+   "file_year": 2025,
+   "matches": 91,
+   "sets": 214,
+   "aces_per_set": 3.54,
+   "ace_excess_per_set": -1.94,
+   "ci_low": -2.31,
+   "ci_high": -1.59,
+   "name": "Indian Wells Masters"
+  },
+  {
+   "file_year": 2026,
+   "matches": 92,
+   "sets": 217,
+   "aces_per_set": 5.66,
+   "ace_excess_per_set": -0.23,
+   "ci_low": -0.66,
+   "ci_high": 0.18,
+   "name": "Indian Wells Masters"
+  },
+  {
+   "file_year": 2015,
+   "matches": 53,
+   "sets": 122,
+   "aces_per_set": 3.11,
+   "ace_excess_per_set": -0.67,
+   "ci_low": -1.07,
+   "ci_high": -0.29,
+   "name": "Monte Carlo"
+  },
+  {
+   "file_year": 2016,
+   "matches": 55,
+   "sets": 129,
+   "aces_per_set": 3.11,
+   "ace_excess_per_set": -0.34,
+   "ci_low": -0.66,
+   "ci_high": -0.03,
+   "name": "Monte Carlo"
+  },
+  {
+   "file_year": 2017,
+   "matches": 54,
+   "sets": 128,
+   "aces_per_set": 2.32,
+   "ace_excess_per_set": -1.06,
+   "ci_low": -1.35,
+   "ci_high": -0.71,
+   "name": "Monte Carlo"
+  },
+  {
+   "file_year": 2018,
+   "matches": 54,
+   "sets": 130,
+   "aces_per_set": 2.98,
+   "ace_excess_per_set": -0.62,
+   "ci_low": -0.98,
+   "ci_high": -0.19,
+   "name": "Monte Carlo"
+  },
+  {
+   "file_year": 2019,
+   "matches": 52,
+   "sets": 119,
+   "aces_per_set": 2.21,
+   "ace_excess_per_set": -0.87,
+   "ci_low": -1.19,
+   "ci_high": -0.52,
+   "name": "Monte Carlo"
+  },
+  {
+   "file_year": 2021,
+   "matches": 52,
+   "sets": 116,
+   "aces_per_set": 2.27,
+   "ace_excess_per_set": -0.79,
+   "ci_low": -1.1,
+   "ci_high": -0.51,
+   "name": "Monte Carlo"
+  },
+  {
+   "file_year": 2022,
+   "matches": 53,
+   "sets": 132,
+   "aces_per_set": 2.61,
+   "ace_excess_per_set": -0.49,
+   "ci_low": -0.82,
+   "ci_high": -0.14,
+   "name": "Monte Carlo"
+  },
+  {
+   "file_year": 2023,
+   "matches": 52,
+   "sets": 125,
+   "aces_per_set": 3.25,
+   "ace_excess_per_set": -0.43,
+   "ci_low": -0.78,
+   "ci_high": -0.03,
+   "name": "Monte Carlo"
+  },
+  {
+   "file_year": 2024,
+   "matches": 54,
+   "sets": 125,
+   "aces_per_set": 2.95,
+   "ace_excess_per_set": -0.5,
+   "ci_low": -0.84,
+   "ci_high": -0.16,
+   "name": "Monte Carlo"
+  },
+  {
+   "file_year": 2025,
+   "matches": 54,
+   "sets": 137,
+   "aces_per_set": 2.57,
+   "ace_excess_per_set": -0.75,
+   "ci_low": -1.11,
+   "ci_high": -0.4,
+   "name": "Monte Carlo"
+  },
+  {
+   "file_year": 2026,
+   "matches": 53,
+   "sets": 126,
+   "aces_per_set": 2.78,
+   "ace_excess_per_set": -1.04,
+   "ci_low": -1.3,
+   "ci_high": -0.77,
+   "name": "Monte Carlo"
+  },
+  {
+   "file_year": 2015,
+   "matches": 51,
+   "sets": 119,
+   "aces_per_set": 4.55,
+   "ace_excess_per_set": 0.79,
+   "ci_low": 0.36,
+   "ci_high": 1.25,
+   "name": "Rome Masters"
+  },
+  {
+   "file_year": 2016,
+   "matches": 53,
+   "sets": 124,
+   "aces_per_set": 3.41,
+   "ace_excess_per_set": -0.07,
+   "ci_low": -0.46,
+   "ci_high": 0.32,
+   "name": "Rome Masters"
+  },
+  {
+   "file_year": 2017,
+   "matches": 53,
+   "sets": 122,
+   "aces_per_set": 4.7,
+   "ace_excess_per_set": 0.32,
+   "ci_low": -0.16,
+   "ci_high": 0.82,
+   "name": "Rome Masters"
+  },
+  {
+   "file_year": 2018,
+   "matches": 52,
+   "sets": 127,
+   "aces_per_set": 3.5,
+   "ace_excess_per_set": -0.03,
+   "ci_low": -0.28,
+   "ci_high": 0.21,
+   "name": "Rome Masters"
+  },
+  {
+   "file_year": 2019,
+   "matches": 53,
+   "sets": 128,
+   "aces_per_set": 3.3,
+   "ace_excess_per_set": 0.35,
+   "ci_low": -0.03,
+   "ci_high": 0.74,
+   "name": "Rome Masters"
+  },
+  {
+   "file_year": 2020,
+   "matches": 54,
+   "sets": 124,
+   "aces_per_set": 3.49,
+   "ace_excess_per_set": 0.43,
+   "ci_low": -0.01,
+   "ci_high": 0.88,
+   "name": "Rome Masters"
+  },
+  {
+   "file_year": 2021,
+   "matches": 53,
+   "sets": 122,
+   "aces_per_set": 3.69,
+   "ace_excess_per_set": 0.6,
+   "ci_low": 0.05,
+   "ci_high": 1.2,
+   "name": "Rome Masters"
+  },
+  {
+   "file_year": 2022,
+   "matches": 55,
+   "sets": 129,
+   "aces_per_set": 3.31,
+   "ace_excess_per_set": -0.13,
+   "ci_low": -0.61,
+   "ci_high": 0.31,
+   "name": "Rome Masters"
+  },
+  {
+   "file_year": 2023,
+   "matches": 92,
+   "sets": 219,
+   "aces_per_set": 3.09,
+   "ace_excess_per_set": 0.0,
+   "ci_low": -0.23,
+   "ci_high": 0.25,
+   "name": "Rome Masters"
+  },
+  {
+   "file_year": 2024,
+   "matches": 93,
+   "sets": 220,
+   "aces_per_set": 3.65,
+   "ace_excess_per_set": -0.01,
+   "ci_low": -0.34,
+   "ci_high": 0.33,
+   "name": "Rome Masters"
+  },
+  {
+   "file_year": 2025,
+   "matches": 91,
+   "sets": 208,
+   "aces_per_set": 3.0,
+   "ace_excess_per_set": -0.3,
+   "ci_low": -0.6,
+   "ci_high": -0.02,
+   "name": "Rome Masters"
+  },
+  {
+   "file_year": 2026,
+   "matches": 93,
+   "sets": 220,
+   "aces_per_set": 3.31,
+   "ace_excess_per_set": -0.29,
+   "ci_low": -0.57,
+   "ci_high": 0.0,
+   "name": "Rome Masters"
+  },
+  {
+   "file_year": 2015,
+   "matches": 54,
+   "sets": 125,
+   "aces_per_set": 6.14,
+   "ace_excess_per_set": -0.19,
+   "ci_low": -0.71,
+   "ci_high": 0.38,
+   "name": "Canada Masters"
+  },
+  {
+   "file_year": 2016,
+   "matches": 51,
+   "sets": 117,
+   "aces_per_set": 6.21,
+   "ace_excess_per_set": 0.15,
+   "ci_low": -0.36,
+   "ci_high": 0.69,
+   "name": "Canada Masters"
+  },
+  {
+   "file_year": 2017,
+   "matches": 55,
+   "sets": 135,
+   "aces_per_set": 4.87,
+   "ace_excess_per_set": -0.49,
+   "ci_low": -0.92,
+   "ci_high": -0.05,
+   "name": "Canada Masters"
+  },
+  {
+   "file_year": 2018,
+   "matches": 54,
+   "sets": 123,
+   "aces_per_set": 6.07,
+   "ace_excess_per_set": 0.41,
+   "ci_low": -0.12,
+   "ci_high": 0.99,
+   "name": "Canada Masters"
+  },
+  {
+   "file_year": 2019,
+   "matches": 53,
+   "sets": 124,
+   "aces_per_set": 5.28,
+   "ace_excess_per_set": -0.05,
+   "ci_low": -0.54,
+   "ci_high": 0.44,
+   "name": "Canada Masters"
+  },
+  {
+   "file_year": 2021,
+   "matches": 46,
+   "sets": 110,
+   "aces_per_set": 6.71,
+   "ace_excess_per_set": 0.35,
+   "ci_low": -0.14,
+   "ci_high": 0.87,
+   "name": "Canada Masters"
+  },
+  {
+   "file_year": 2022,
+   "matches": 54,
+   "sets": 127,
+   "aces_per_set": 5.21,
+   "ace_excess_per_set": -0.17,
+   "ci_low": -0.69,
+   "ci_high": 0.35,
+   "name": "Canada Masters"
+  },
+  {
+   "file_year": 2023,
+   "matches": 54,
+   "sets": 127,
+   "aces_per_set": 5.33,
+   "ace_excess_per_set": 0.35,
+   "ci_low": -0.32,
+   "ci_high": 0.97,
+   "name": "Canada Masters"
+  },
+  {
+   "file_year": 2024,
+   "matches": 52,
+   "sets": 122,
+   "aces_per_set": 4.49,
+   "ace_excess_per_set": -1.24,
+   "ci_low": -1.69,
+   "ci_high": -0.78,
+   "name": "Canada Masters"
+  },
+  {
+   "file_year": 2025,
+   "matches": 90,
+   "sets": 214,
+   "aces_per_set": 5.72,
+   "ace_excess_per_set": -0.24,
+   "ci_low": -0.55,
+   "ci_high": 0.08,
+   "name": "Canada Masters"
+  },
+  {
+   "file_year": 2026,
+   "matches": 91,
+   "sets": 217,
+   "aces_per_set": 4.43,
+   "ace_excess_per_set": -1.28,
+   "ci_low": -1.61,
+   "ci_high": -0.96,
+   "name": "Canada Masters"
+  },
+  {
+   "file_year": 2015,
+   "matches": 55,
+   "sets": 130,
+   "aces_per_set": 5.96,
+   "ace_excess_per_set": 0.18,
+   "ci_low": -0.31,
+   "ci_high": 0.69,
+   "name": "Cincinnati Masters"
+  },
+  {
+   "file_year": 2016,
+   "matches": 52,
+   "sets": 121,
+   "aces_per_set": 6.52,
+   "ace_excess_per_set": 0.72,
+   "ci_low": 0.11,
+   "ci_high": 1.36,
+   "name": "Cincinnati Masters"
+  },
+  {
+   "file_year": 2017,
+   "matches": 55,
+   "sets": 126,
+   "aces_per_set": 7.0,
+   "ace_excess_per_set": 0.74,
+   "ci_low": 0.18,
+   "ci_high": 1.3,
+   "name": "Cincinnati Masters"
+  },
+  {
+   "file_year": 2018,
+   "matches": 54,
+   "sets": 133,
+   "aces_per_set": 6.31,
+   "ace_excess_per_set": 0.36,
+   "ci_low": -0.27,
+   "ci_high": 1.05,
+   "name": "Cincinnati Masters"
+  },
+  {
+   "file_year": 2019,
+   "matches": 53,
+   "sets": 122,
+   "aces_per_set": 6.15,
+   "ace_excess_per_set": 0.16,
+   "ci_low": -0.34,
+   "ci_high": 0.72,
+   "name": "Cincinnati Masters"
+  },
+  {
+   "file_year": 2020,
+   "matches": 53,
+   "sets": 125,
+   "aces_per_set": 5.99,
+   "ace_excess_per_set": -0.35,
+   "ci_low": -0.9,
+   "ci_high": 0.24,
+   "name": "Cincinnati Masters"
+  },
+  {
+   "file_year": 2021,
+   "matches": 55,
+   "sets": 133,
+   "aces_per_set": 6.47,
+   "ace_excess_per_set": 0.75,
+   "ci_low": 0.23,
+   "ci_high": 1.33,
+   "name": "Cincinnati Masters"
+  },
+  {
+   "file_year": 2022,
+   "matches": 54,
+   "sets": 132,
+   "aces_per_set": 5.95,
+   "ace_excess_per_set": 0.32,
+   "ci_low": -0.17,
+   "ci_high": 0.85,
+   "name": "Cincinnati Masters"
+  },
+  {
+   "file_year": 2023,
+   "matches": 50,
+   "sets": 121,
+   "aces_per_set": 4.33,
+   "ace_excess_per_set": -1.22,
+   "ci_low": -1.71,
+   "ci_high": -0.7,
+   "name": "Cincinnati Masters"
+  },
+  {
+   "file_year": 2024,
+   "matches": 52,
+   "sets": 128,
+   "aces_per_set": 6.18,
+   "ace_excess_per_set": 0.45,
+   "ci_low": -0.03,
+   "ci_high": 0.95,
+   "name": "Cincinnati Masters"
+  },
+  {
+   "file_year": 2025,
+   "matches": 87,
+   "sets": 200,
+   "aces_per_set": 6.22,
+   "ace_excess_per_set": 0.65,
+   "ci_low": 0.26,
+   "ci_high": 1.03,
+   "name": "Cincinnati Masters"
+  },
+  {
+   "file_year": 2026,
+   "matches": 92,
+   "sets": 219,
+   "aces_per_set": 5.99,
+   "ace_excess_per_set": 0.3,
+   "ci_low": -0.11,
+   "ci_high": 0.72,
+   "name": "Cincinnati Masters"
+  },
+  {
+   "file_year": 2015,
+   "matches": 55,
+   "sets": 132,
+   "aces_per_set": 6.17,
+   "ace_excess_per_set": -0.05,
+   "ci_low": -0.55,
+   "ci_high": 0.47,
+   "name": "Shanghai Masters"
+  },
+  {
+   "file_year": 2016,
+   "matches": 54,
+   "sets": 124,
+   "aces_per_set": 4.95,
+   "ace_excess_per_set": -0.11,
+   "ci_low": -0.61,
+   "ci_high": 0.35,
+   "name": "Shanghai Masters"
+  },
+  {
+   "file_year": 2017,
+   "matches": 51,
+   "sets": 119,
+   "aces_per_set": 7.53,
+   "ace_excess_per_set": 1.9,
+   "ci_low": 1.29,
+   "ci_high": 2.52,
+   "name": "Shanghai Masters"
+  },
+  {
+   "file_year": 2018,
+   "matches": 54,
+   "sets": 129,
+   "aces_per_set": 6.46,
+   "ace_excess_per_set": 0.87,
+   "ci_low": 0.42,
+   "ci_high": 1.31,
+   "name": "Shanghai Masters"
+  },
+  {
+   "file_year": 2019,
+   "matches": 53,
+   "sets": 118,
+   "aces_per_set": 6.53,
+   "ace_excess_per_set": 0.91,
+   "ci_low": 0.37,
+   "ci_high": 1.46,
+   "name": "Shanghai Masters"
+  },
+  {
+   "file_year": 2023,
+   "matches": 92,
+   "sets": 221,
+   "aces_per_set": 5.11,
+   "ace_excess_per_set": 0.01,
+   "ci_low": -0.41,
+   "ci_high": 0.42,
+   "name": "Shanghai Masters"
+  },
+  {
+   "file_year": 2024,
+   "matches": 94,
+   "sets": 219,
+   "aces_per_set": 5.53,
+   "ace_excess_per_set": 0.16,
+   "ci_low": -0.18,
+   "ci_high": 0.51,
+   "name": "Shanghai Masters"
+  },
+  {
+   "file_year": 2025,
+   "matches": 88,
+   "sets": 209,
+   "aces_per_set": 5.72,
+   "ace_excess_per_set": 0.32,
+   "ci_low": -0.01,
+   "ci_high": 0.67,
+   "name": "Shanghai Masters"
+  },
+  {
+   "file_year": 2026,
+   "matches": 91,
+   "sets": 220,
+   "aces_per_set": 6.55,
+   "ace_excess_per_set": 1.1,
+   "ci_low": 0.73,
+   "ci_high": 1.56,
+   "name": "Shanghai Masters"
+  },
+  {
+   "file_year": 2015,
+   "matches": 124,
+   "sets": 450,
+   "aces_per_set": 3.49,
+   "ace_excess_per_set": 0.04,
+   "ci_low": -0.16,
+   "ci_high": 0.24,
+   "name": "Roland Garros"
+  },
+  {
+   "file_year": 2016,
+   "matches": 122,
+   "sets": 441,
+   "aces_per_set": 3.68,
+   "ace_excess_per_set": -0.12,
+   "ci_low": -0.35,
+   "ci_high": 0.12,
+   "name": "Roland Garros"
+  },
+  {
+   "file_year": 2017,
+   "matches": 120,
+   "sets": 428,
+   "aces_per_set": 3.75,
+   "ace_excess_per_set": 0.02,
+   "ci_low": -0.25,
+   "ci_high": 0.29,
+   "name": "Roland Garros"
+  },
+  {
+   "file_year": 2018,
+   "matches": 125,
+   "sets": 468,
+   "aces_per_set": 3.59,
+   "ace_excess_per_set": 0.19,
+   "ci_low": -0.07,
+   "ci_high": 0.42,
+   "name": "Roland Garros"
+  },
+  {
+   "file_year": 2019,
+   "matches": 125,
+   "sets": 463,
+   "aces_per_set": 3.42,
+   "ace_excess_per_set": 0.14,
+   "ci_low": -0.09,
+   "ci_high": 0.41,
+   "name": "Roland Garros"
+  },
+  {
+   "file_year": 2020,
+   "matches": 125,
+   "sets": 450,
+   "aces_per_set": 2.66,
+   "ace_excess_per_set": -0.49,
+   "ci_low": -0.72,
+   "ci_high": -0.24,
+   "name": "Roland Garros"
+  },
+  {
+   "file_year": 2021,
+   "matches": 123,
+   "sets": 450,
+   "aces_per_set": 3.52,
+   "ace_excess_per_set": 0.38,
+   "ci_low": 0.16,
+   "ci_high": 0.62,
+   "name": "Roland Garros"
+  },
+  {
+   "file_year": 2022,
+   "matches": 124,
+   "sets": 457,
+   "aces_per_set": 3.21,
+   "ace_excess_per_set": 0.02,
+   "ci_low": -0.22,
+   "ci_high": 0.29,
+   "name": "Roland Garros"
+  },
+  {
+   "file_year": 2023,
+   "matches": 124,
+   "sets": 472,
+   "aces_per_set": 2.96,
+   "ace_excess_per_set": -0.35,
+   "ci_low": -0.55,
+   "ci_high": -0.16,
+   "name": "Roland Garros"
+  },
+  {
+   "file_year": 2024,
+   "matches": 123,
+   "sets": 469,
+   "aces_per_set": 3.28,
+   "ace_excess_per_set": -0.01,
+   "ci_low": -0.22,
+   "ci_high": 0.2,
+   "name": "Roland Garros"
+  },
+  {
+   "file_year": 2025,
+   "matches": 117,
+   "sets": 438,
+   "aces_per_set": 3.55,
+   "ace_excess_per_set": 0.11,
+   "ci_low": -0.12,
+   "ci_high": 0.35,
+   "name": "Roland Garros"
+  },
+  {
+   "file_year": 2026,
+   "matches": 118,
+   "sets": 455,
+   "aces_per_set": 4.33,
+   "ace_excess_per_set": 0.58,
+   "ci_low": 0.29,
+   "ci_high": 0.85,
+   "name": "Roland Garros"
+  },
+  {
+   "file_year": 2015,
+   "matches": 124,
+   "sets": 468,
+   "aces_per_set": 6.37,
+   "ace_excess_per_set": -0.31,
+   "ci_low": -0.63,
+   "ci_high": 0.01,
+   "name": "Wimbledon"
+  },
+  {
+   "file_year": 2016,
+   "matches": 124,
+   "sets": 463,
+   "aces_per_set": 5.97,
+   "ace_excess_per_set": -1.1,
+   "ci_low": -1.46,
+   "ci_high": -0.73,
+   "name": "Wimbledon"
+  },
+  {
+   "file_year": 2017,
+   "matches": 117,
+   "sets": 430,
+   "aces_per_set": 5.7,
+   "ace_excess_per_set": -1.1,
+   "ci_low": -1.43,
+   "ci_high": -0.78,
+   "name": "Wimbledon"
+  },
+  {
+   "file_year": 2018,
+   "matches": 126,
+   "sets": 470,
+   "aces_per_set": 6.52,
+   "ace_excess_per_set": -0.22,
+   "ci_low": -0.57,
+   "ci_high": 0.16,
+   "name": "Wimbledon"
+  },
+  {
+   "file_year": 2019,
+   "matches": 124,
+   "sets": 451,
+   "aces_per_set": 5.33,
+   "ace_excess_per_set": -1.08,
+   "ci_low": -1.41,
+   "ci_high": -0.75,
+   "name": "Wimbledon"
+  },
+  {
+   "file_year": 2021,
+   "matches": 123,
+   "sets": 463,
+   "aces_per_set": 5.21,
+   "ace_excess_per_set": -1.12,
+   "ci_low": -1.43,
+   "ci_high": -0.81,
+   "name": "Wimbledon"
+  },
+  {
+   "file_year": 2022,
+   "matches": 122,
+   "sets": 451,
+   "aces_per_set": 5.1,
+   "ace_excess_per_set": -1.05,
+   "ci_low": -1.35,
+   "ci_high": -0.75,
+   "name": "Wimbledon"
+  },
+  {
+   "file_year": 2023,
+   "matches": 126,
+   "sets": 469,
+   "aces_per_set": 5.51,
+   "ace_excess_per_set": -0.83,
+   "ci_low": -1.15,
+   "ci_high": -0.47,
+   "name": "Wimbledon"
+  },
+  {
+   "file_year": 2024,
+   "matches": 121,
+   "sets": 473,
+   "aces_per_set": 5.92,
+   "ace_excess_per_set": -0.34,
+   "ci_low": -0.7,
+   "ci_high": 0.03,
+   "name": "Wimbledon"
+  },
+  {
+   "file_year": 2025,
+   "matches": 122,
+   "sets": 458,
+   "aces_per_set": 5.93,
+   "ace_excess_per_set": -0.49,
+   "ci_low": -0.85,
+   "ci_high": -0.13,
+   "name": "Wimbledon"
+  },
+  {
+   "file_year": 2026,
+   "matches": 122,
+   "sets": 453,
+   "aces_per_set": 6.17,
+   "ace_excess_per_set": -0.29,
+   "ci_low": -0.66,
+   "ci_high": 0.08,
+   "name": "Wimbledon"
+  },
+  {
+   "file_year": 2015,
+   "matches": 113,
+   "sets": 412,
+   "aces_per_set": 5.4,
+   "ace_excess_per_set": 0.11,
+   "ci_low": -0.14,
+   "ci_high": 0.37,
+   "name": "US Open"
+  },
+  {
+   "file_year": 2016,
+   "matches": 117,
+   "sets": 440,
+   "aces_per_set": 4.38,
+   "ace_excess_per_set": -1.02,
+   "ci_low": -1.3,
+   "ci_high": -0.73,
+   "name": "US Open"
+  },
+  {
+   "file_year": 2017,
+   "matches": 121,
+   "sets": 445,
+   "aces_per_set": 4.62,
+   "ace_excess_per_set": -0.75,
+   "ci_low": -1.02,
+   "ci_high": -0.48,
+   "name": "US Open"
+  },
+  {
+   "file_year": 2018,
+   "matches": 114,
+   "sets": 415,
+   "aces_per_set": 5.28,
+   "ace_excess_per_set": -0.32,
+   "ci_low": -0.6,
+   "ci_high": -0.01,
+   "name": "US Open"
+  },
+  {
+   "file_year": 2019,
+   "matches": 120,
+   "sets": 460,
+   "aces_per_set": 5.09,
+   "ace_excess_per_set": -0.57,
+   "ci_low": -0.87,
+   "ci_high": -0.28,
+   "name": "US Open"
+  },
+  {
+   "file_year": 2020,
+   "matches": 122,
+   "sets": 454,
+   "aces_per_set": 5.04,
+   "ace_excess_per_set": -0.3,
+   "ci_low": -0.63,
+   "ci_high": 0.03,
+   "name": "US Open"
+  },
+  {
+   "file_year": 2021,
+   "matches": 122,
+   "sets": 477,
+   "aces_per_set": 6.1,
+   "ace_excess_per_set": 0.92,
+   "ci_low": 0.58,
+   "ci_high": 1.23,
+   "name": "US Open"
+  },
+  {
+   "file_year": 2022,
+   "matches": 120,
+   "sets": 463,
+   "aces_per_set": 5.11,
+   "ace_excess_per_set": 0.0,
+   "ci_low": -0.24,
+   "ci_high": 0.24,
+   "name": "US Open"
+  },
+  {
+   "file_year": 2023,
+   "matches": 121,
+   "sets": 447,
+   "aces_per_set": 4.92,
+   "ace_excess_per_set": -0.13,
+   "ci_low": -0.4,
+   "ci_high": 0.14,
+   "name": "US Open"
+  },
+  {
+   "file_year": 2024,
+   "matches": 119,
+   "sets": 435,
+   "aces_per_set": 5.18,
+   "ace_excess_per_set": -0.17,
+   "ci_low": -0.43,
+   "ci_high": 0.1,
+   "name": "US Open"
+  },
+  {
+   "file_year": 2025,
+   "matches": 120,
+   "sets": 441,
+   "aces_per_set": 5.36,
+   "ace_excess_per_set": -0.31,
+   "ci_low": -0.56,
+   "ci_high": -0.06,
+   "name": "US Open"
+  },
+  {
+   "file_year": 2026,
+   "matches": 125,
+   "sets": 475,
+   "aces_per_set": 5.04,
+   "ace_excess_per_set": -0.37,
+   "ci_low": -0.62,
+   "ci_high": -0.12,
+   "name": "US Open"
+  },
+  {
+   "file_year": 2015,
+   "matches": 123,
+   "sets": 454,
+   "aces_per_set": 5.96,
+   "ace_excess_per_set": 0.58,
+   "ci_low": 0.3,
+   "ci_high": 0.9,
+   "name": "Australian Open"
+  },
+  {
+   "file_year": 2016,
+   "matches": 121,
+   "sets": 443,
+   "aces_per_set": 5.98,
+   "ace_excess_per_set": 0.73,
+   "ci_low": 0.45,
+   "ci_high": 1.03,
+   "name": "Australian Open"
+  },
+  {
+   "file_year": 2017,
+   "matches": 122,
+   "sets": 454,
+   "aces_per_set": 5.72,
+   "ace_excess_per_set": 0.54,
+   "ci_low": 0.2,
+   "ci_high": 0.9,
+   "name": "Australian Open"
+  },
+  {
+   "file_year": 2018,
+   "matches": 123,
+   "sets": 456,
+   "aces_per_set": 5.93,
+   "ace_excess_per_set": 0.34,
+   "ci_low": 0.02,
+   "ci_high": 0.65,
+   "name": "Australian Open"
+  },
+  {
+   "file_year": 2019,
+   "matches": 120,
+   "sets": 448,
+   "aces_per_set": 6.7,
+   "ace_excess_per_set": 1.28,
+   "ci_low": 0.96,
+   "ci_high": 1.6,
+   "name": "Australian Open"
+  },
+  {
+   "file_year": 2020,
+   "matches": 124,
+   "sets": 461,
+   "aces_per_set": 5.47,
+   "ace_excess_per_set": 0.03,
+   "ci_low": -0.25,
+   "ci_high": 0.31,
+   "name": "Australian Open"
+  },
+  {
+   "file_year": 2021,
+   "matches": 121,
+   "sets": 440,
+   "aces_per_set": 5.46,
+   "ace_excess_per_set": 0.4,
+   "ci_low": 0.09,
+   "ci_high": 0.73,
+   "name": "Australian Open"
+  },
+  {
+   "file_year": 2022,
+   "matches": 125,
+   "sets": 468,
+   "aces_per_set": 5.16,
+   "ace_excess_per_set": 0.01,
+   "ci_low": -0.33,
+   "ci_high": 0.33,
+   "name": "Australian Open"
+  },
+  {
+   "file_year": 2023,
+   "matches": 126,
+   "sets": 477,
+   "aces_per_set": 5.29,
+   "ace_excess_per_set": 0.18,
+   "ci_low": -0.12,
+   "ci_high": 0.49,
+   "name": "Australian Open"
+  },
+  {
+   "file_year": 2024,
+   "matches": 123,
+   "sets": 485,
+   "aces_per_set": 5.65,
+   "ace_excess_per_set": 0.29,
+   "ci_low": 0.01,
+   "ci_high": 0.6,
+   "name": "Australian Open"
+  },
+  {
+   "file_year": 2025,
+   "matches": 118,
+   "sets": 456,
+   "aces_per_set": 5.55,
+   "ace_excess_per_set": 0.31,
+   "ci_low": 0.01,
+   "ci_high": 0.61,
+   "name": "Australian Open"
+  },
+  {
+   "file_year": 2026,
+   "matches": 120,
+   "sets": 441,
+   "aces_per_set": 5.91,
+   "ace_excess_per_set": 0.39,
+   "ci_low": 0.04,
+   "ci_high": 0.73,
+   "name": "Australian Open"
+  }
+ ]
+}
