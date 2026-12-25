@@ -14,6 +14,7 @@ from checks import check_clean, check_counts, check_seasons, open_read_only, sea
 from clean import ROOT, clean_matches, download_date, read_raw, read_tournaments
 from court_pace import load_court_pace, update_court_pace
 from download import update_raw
+from editions import build_editions, check_editions, write_editions
 from elo import write_elo
 from export import export_all
 from load import LIVE_DB, write_matches
@@ -37,13 +38,17 @@ def build(new_db, export_dir):
     """Build and check a new database, then export the results from it."""
     print("\n1. Clean")
     tournaments = read_tournaments()
-    clean = clean_matches(read_raw(), tournaments)
+    raw = read_raw()
+    clean = clean_matches(raw, tournaments)
+    editions = build_editions(raw, clean, tournaments)
     changes = season_changes(LIVE_DB, clean)
-    stop_if(check_clean(clean) + check_seasons(changes, int(clean["file_year"].max())))
+    stop_if(check_clean(clean) + check_editions(editions, clean)
+            + check_seasons(changes, int(clean["file_year"].max())))
 
     print("\n2. Load and Elo (in a copy)")
     copy_database(LIVE_DB, new_db)
     write_matches(clean, tournaments, new_db, download_date())
+    write_editions(editions, new_db)
     write_elo(new_db)
     load_court_pace(new_db)
 

@@ -89,9 +89,9 @@ closecalldata/
 
 ## Data model (summary)
 
-Built so far: `matches`, `tournaments`, `players`, `elo_long`, and derived aggregate tables: `serve_advantage_by_year`, `serve_advantage_pooled`, `elo_ranking_snapshots` and `player_season_cards`.
+Built so far: `matches`, `tournaments`, `players`, `editions` (one row per tournament and year), `elo_long`, and derived aggregate tables: `serve_advantage_by_year`, `serve_advantage_pooled`, `elo_ranking_snapshots` and `player_season_cards`.
 
-Planned: `venues`, `editions`, `weather`, `rankings`, `ball_notes`.
+Planned: `venues`, `weather`, `rankings`, `ball_notes`.
 
 Every table includes `source` and `licence` columns, and tables of my own are kept separate from third-party data.
 

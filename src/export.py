@@ -40,11 +40,9 @@ def build_rankings(long, players, games):
 def build_calendar(con, year):
     """The season's tournaments in date order: one row per tournament, no results."""
     return pd.read_sql("""
-        SELECT tourney_name AS tournament, tourney_level AS level, surface, indoor AS indoor_outdoor,
-               MIN(date) AS first_match, MAX(date) AS last_match, COUNT(*) AS matches,
-               MAX(round_order = 8) AS final_played
-        FROM matches WHERE file_year = ?
-        GROUP BY tourney_id ORDER BY tourney_start, tourney_id
+        SELECT name AS tournament, level, phase, surface, indoor_outdoor, draw_size,
+               first_match, last_match, matches, final
+        FROM editions WHERE year = ? ORDER BY first_match, tourney_id
     """, con, params=[year])
 
 
