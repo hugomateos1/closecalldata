@@ -23,7 +23,7 @@ Updated on 26/12/2026.
 - **Database:** 71,561 ATP main-draw singles matches, 2000-2026 (TML files downloaded on 26/12/2026). All tour-level events in scope are included, not only the 14 biggest ones.
 - **Weekly update:** one command, `python src/run_weekly.py`, downloads the data, cleans it, recalculates the Elo ratings, runs the checks and replaces the database. The analysis tables and charts are still updated by running the notebooks by hand.
 - **Editions table:** one row per tournament and year (1,734 editions), divided into three phases that say when each one joins the analysis: phase 1, Grand Slams, Masters 1000 and ATP Finals (369); phase 2, ATP 500 (304); phase 3, ATP 250 (1,061).
-- **Analysis:** serve advantage and altitude cover the 14 events listed under Scope, and weather covers the 12 outdoor ones. For the ATP 500 events (phase 2), venues, altitude and weather since 2015 are collected; their analysis comes next.
+- **Analysis:** serve advantage and altitude cover the 14 events listed under Scope, and weather covers the 12 outdoor ones. Aces and serve points won above expectation now cover the whole tour since 2015 (69 events with at least 100 matches), with venues, altitude and weather for the ATP 500 (phase 2) and ATP 250 (phase 3) events too (`src/tour_aces.py`, `src/conditions.py`).
 - **Court pace:** third-party values from courtspeed.com, marked "Educational use only". The table is private and is not published here.
 - **Website:** a separate project that runs only on a local computer. It is not published. TML's permission covers X and GitHub only, so a public website needs their confirmation first.
 
@@ -78,6 +78,7 @@ Attributions:
 
 - Data source: TennisMyLife — https://stats.tennismylife.org. TennisMyLife describes its database as based on the work of Jeff Sackmann / Tennis Abstract (CC BY-NC-SA 4.0).
 - Weather data by [Open-Meteo.com](https://open-meteo.com).
+- Some venue coordinates © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL).
 
 This project is not affiliated with the ATP, the ITF or any tournament.
 
@@ -111,7 +112,7 @@ Every table includes `source` and `licence` columns, and tables of my own are ke
 3. Venues, altitude, weather and serve advantage for the 14 tournaments. *(done; balls pending)*
 4. Profiles by conditions and recent form.
 5. Website. *(local version only, in a separate project; not published)*
-6. Extend the conditions and analysis to ATP 500 (phase 2) and then ATP 250 (phase 3). *(their matches are already in the database)*
+6. Extend the conditions and analysis to ATP 500 (phase 2) and then ATP 250 (phase 3). *(venues, altitude, weather and serve analysis done; court pace and balls pending)*
 
 ## Code licence
 

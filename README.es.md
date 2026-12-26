@@ -23,7 +23,7 @@ Actualizado el 26/12/2026.
 - **Base de datos:** 71.561 partidos individuales del cuadro principal de la ATP, 2000-2026 (archivos de TML descargados el 26/12/2026). Incluye todos los torneos del circuito dentro del alcance, no solo los 14 más grandes.
 - **Actualización semanal:** un solo comando, `python src/run_weekly.py`, descarga los datos, los limpia, recalcula el Elo, pasa las comprobaciones y sustituye la base de datos. Las tablas de análisis y los gráficos todavía se actualizan ejecutando los notebooks a mano.
 - **Tabla de ediciones:** una fila por torneo y año (1.734 ediciones), dividida en tres fases que indican cuándo entra cada una en el análisis: fase 1, Grand Slams, Masters 1000 y ATP Finals (369); fase 2, ATP 500 (304); fase 3, ATP 250 (1.061).
-- **Análisis:** la ventaja al saque y la altitud cubren los 14 torneos indicados en Alcance, y el clima, los 12 que se juegan al aire libre. De los ATP 500 (fase 2) ya están recogidos las sedes, la altitud y el clima desde 2015; lo siguiente es su análisis.
+- **Análisis:** la ventaja al saque y la altitud cubren los 14 torneos indicados en Alcance, y el clima, los 12 que se juegan al aire libre. Los aces y los puntos ganados al saque por encima de lo esperado cubren ya todo el circuito desde 2015 (69 torneos con al menos 100 partidos), con sedes, altitud y clima también de los ATP 500 (fase 2) y ATP 250 (fase 3) (`src/tour_aces.py`, `src/conditions.py`).
 - **Velocidad de pista:** valores de terceros de courtspeed.com, marcados como "Educational use only" (solo uso educativo). La tabla es privada y no se publica aquí.
 - **Web:** un proyecto aparte que solo funciona en un ordenador local. No está publicada. El permiso de TML cubre solo X y GitHub, así que una web pública necesita antes su confirmación.
 
@@ -78,6 +78,7 @@ Atribuciones:
 
 - Fuente de datos: TennisMyLife — https://stats.tennismylife.org. TennisMyLife describe su base de datos como basada en el trabajo de Jeff Sackmann / Tennis Abstract (CC BY-NC-SA 4.0).
 - Datos meteorológicos de [Open-Meteo.com](https://open-meteo.com).
+- Algunas coordenadas de sedes © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL).
 
 Este proyecto no está afiliado a la ATP, a la ITF ni a ningún torneo.
 
@@ -111,7 +112,7 @@ Cada tabla incluye las columnas `source` y `licence`, y las tablas propias se ma
 3. Sedes, altitud, clima y ventaja al saque de los 14 torneos. *(hecho; faltan las bolas)*
 4. Perfiles por condiciones y forma reciente.
 5. Web. *(solo versión local, en un proyecto aparte; no publicada)*
-6. Ampliar las condiciones y el análisis a los ATP 500 (fase 2) y después a los ATP 250 (fase 3). *(sus partidos ya están en la base de datos)*
+6. Ampliar las condiciones y el análisis a los ATP 500 (fase 2) y después a los ATP 250 (fase 3). *(sedes, altitud, clima y análisis del saque hechos; velocidad de pista y bolas pendientes)*
 
 ## Licencia del código
 

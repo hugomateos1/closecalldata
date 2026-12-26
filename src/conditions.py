@@ -1,9 +1,9 @@
-"""Altitude and weather of the ATP 500 editions (phase 2), from Open-Meteo.
+"""Altitude and weather of the ATP 500 (phase 2) and ATP 250 (phase 3) editions, from Open-Meteo.
 
-python src/conditions.py    look up what is missing and save two CSV files in private/
+python src/conditions.py    look up what is missing and save the CSV files in private/
 
 The weekly update only loads those files. Run this again after changing
-data/own/venues_500.csv, or when a new ATP 500 edition has been played.
+data/own/venues_500.csv or venues_250.csv, or when a new edition has been played.
 The 14 events of phase 1 have their own tables, made in notebook 04.
 """
 import json
@@ -19,10 +19,10 @@ from checks import LIVE_DB, open_read_only
 from clean import OWN_DIR, ROOT
 from load import require_copy
 
-VENUES_PATH = OWN_DIR / "venues_500.csv"
+LEVELS = ["500", "250"]
 CACHE_PATH = ROOT / "data" / "cache" / "open_meteo_cache.json"  # shared with notebook 04
-TABLES = {"event_venues_500": ROOT / "private" / "event_venues_500.csv",
-          "edition_weather_500": ROOT / "private" / "edition_weather_500.csv"}
+TABLES = {f"{table}_{level}": ROOT / "private" / f"{table}_{level}.csv"
+          for level in LEVELS for table in ("event_venues", "edition_weather")}
 ARCHIVE_DELAY = 7  # days until the weather archive is complete
 
 # TML marks these editions as outdoor, but they were played indoors
@@ -102,31 +102,35 @@ def build_weather(editions, cache, today):
 
 
 def update_conditions():
-    """Look up altitude and weather, and save both tables."""
+    """Look up altitude and weather, and save both tables for each level."""
     con = open_read_only(LIVE_DB)
     try:
         editions = pd.read_sql("""
-            SELECT tourney_id, name, year, indoor_outdoor, first_match, last_match
-            FROM editions WHERE level = '500' AND year >= 2015 ORDER BY name, year
+            SELECT tourney_id, name, year, level, indoor_outdoor, first_match, last_match
+            FROM editions WHERE level IN ('500', '250') AND year >= 2015 ORDER BY name, year
         """, con)
     finally:
         con.close()
     cache = json.loads(CACHE_PATH.read_text(encoding="utf-8")) if CACHE_PATH.exists() else {}
     known = len(cache)
+    tables = {}
     try:
-        venues = add_altitude(pd.read_csv(VENUES_PATH).drop(columns="altitude_source"), cache)
-        weather = build_weather(match_venues(editions, venues), cache, date.today())
+        for level in LEVELS:
+            venues = pd.read_csv(OWN_DIR / f"venues_{level}.csv").drop(columns="altitude_source")
+            with_venue = match_venues(editions[editions["level"] == level], venues)  # stops before any download
+            tables[f"event_venues_{level}"] = add_altitude(venues, cache)
+            tables[f"edition_weather_{level}"] = build_weather(with_venue, cache, date.today())
     finally:  # keep what was downloaded, even after an error
         if len(cache) > known:
             CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
             CACHE_PATH.write_text(json.dumps(cache), encoding="utf-8")
-    for name, table in [("event_venues_500", venues), ("edition_weather_500", weather)]:
+    for name, table in tables.items():
         table.to_csv(TABLES[name], index=False, encoding="utf-8")
         print(f"{name}: {len(table)} rows saved in {TABLES[name]}")
 
 
 def load_conditions(db_path):
-    """Load both files into a copy of the database."""
+    """Load the files into a copy of the database."""
     con = sqlite3.connect(require_copy(db_path))
     try:
         for name, path in TABLES.items():
