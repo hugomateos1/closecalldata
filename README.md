@@ -23,7 +23,7 @@ Updated on 26/12/2026.
 - **Database:** 71,561 ATP main-draw singles matches, 2000-2026 (TML files downloaded on 26/12/2026). All tour-level events in scope are included, not only the 14 biggest ones.
 - **Weekly update:** one command, `python src/run_weekly.py`, downloads the data, cleans it, recalculates the Elo ratings, runs the checks and replaces the database. The analysis tables and charts are still updated by running the notebooks by hand.
 - **Editions table:** one row per tournament and year (1,734 editions), divided into three phases that say when each one joins the analysis: phase 1, Grand Slams, Masters 1000 and ATP Finals (369); phase 2, ATP 500 (304); phase 3, ATP 250 (1,061).
-- **Analysis:** serve advantage and altitude cover the 14 events listed under Scope, and weather covers the 12 outdoor ones. Venues, altitude and weather for the ATP 500 events come next.
+- **Analysis:** serve advantage and altitude cover the 14 events listed under Scope, and weather covers the 12 outdoor ones. For the ATP 500 events (phase 2), venues, altitude and weather since 2015 are collected; their analysis comes next.
 - **Court pace:** third-party values from courtspeed.com, marked "Educational use only". The table is private and is not published here.
 - **Website:** a separate project that runs only on a local computer. It is not published. TML's permission covers X and GitHub only, so a public website needs their confirmation first.
 

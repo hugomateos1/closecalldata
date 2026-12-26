@@ -12,6 +12,7 @@ from pathlib import Path
 
 from checks import check_clean, check_counts, check_seasons, open_read_only, season_changes
 from clean import ROOT, clean_matches, download_date, read_raw, read_tournaments
+from conditions import load_conditions
 from court_pace import load_court_pace, update_court_pace
 from download import update_raw
 from editions import build_editions, check_editions, write_editions
@@ -51,6 +52,7 @@ def build(new_db, export_dir):
     write_editions(editions, new_db)
     write_elo(new_db)
     load_court_pace(new_db)
+    load_conditions(new_db)
 
     print("\n3. Checks")
     stop_if(check_counts(new_db, len(clean)))

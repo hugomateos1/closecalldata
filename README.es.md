@@ -23,7 +23,7 @@ Actualizado el 26/12/2026.
 - **Base de datos:** 71.561 partidos individuales del cuadro principal de la ATP, 2000-2026 (archivos de TML descargados el 26/12/2026). Incluye todos los torneos del circuito dentro del alcance, no solo los 14 más grandes.
 - **Actualización semanal:** un solo comando, `python src/run_weekly.py`, descarga los datos, los limpia, recalcula el Elo, pasa las comprobaciones y sustituye la base de datos. Las tablas de análisis y los gráficos todavía se actualizan ejecutando los notebooks a mano.
 - **Tabla de ediciones:** una fila por torneo y año (1.734 ediciones), dividida en tres fases que indican cuándo entra cada una en el análisis: fase 1, Grand Slams, Masters 1000 y ATP Finals (369); fase 2, ATP 500 (304); fase 3, ATP 250 (1.061).
-- **Análisis:** la ventaja al saque y la altitud cubren los 14 torneos indicados en Alcance, y el clima, los 12 que se juegan al aire libre. Lo siguiente son las sedes, la altitud y el clima de los ATP 500.
+- **Análisis:** la ventaja al saque y la altitud cubren los 14 torneos indicados en Alcance, y el clima, los 12 que se juegan al aire libre. De los ATP 500 (fase 2) ya están recogidos las sedes, la altitud y el clima desde 2015; lo siguiente es su análisis.
 - **Velocidad de pista:** valores de terceros de courtspeed.com, marcados como "Educational use only" (solo uso educativo). La tabla es privada y no se publica aquí.
 - **Web:** un proyecto aparte que solo funciona en un ordenador local. No está publicada. El permiso de TML cubre solo X y GitHub, así que una web pública necesita antes su confirmación.
 
