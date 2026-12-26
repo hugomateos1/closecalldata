@@ -1,4 +1,6 @@
-"""Save the weekly results as small CSV files with aggregates only.
+"""Save the weekly results as small files with aggregates only.
+
+The CSV files are for us. elo_sensitivity.json has the format the website reads.
 
 Example:  python src/export.py path/to/database.db path/to/folder
 """
@@ -14,6 +16,10 @@ from elo import build_period, rank_range, ranking, read_games
 CREDIT = "Data source: TennisMyLife — https://stats.tennismylife.org"
 LICENCE = "Derived aggregate; non-commercial, see data/Sources.md"
 
+# Texts of the website files (the same as in notebook 08)
+SITE_SOURCE = "Calculated from TennisMyLife match data"
+SITE_LICENCE = "Derived from TML data; non-commercial use only; credit TennisMyLife"
+
 # Columns that would reveal single matches or match-level ratings
 FORBIDDEN = {"match_id", "match_num", "winner_id", "loser_id", "winner_name", "loser_name", "opponent_id",
              "score", "round", "elo_before", "elo_after", "expected", "expected_raw",
@@ -21,7 +27,7 @@ FORBIDDEN = {"match_id", "match_num", "winner_id", "loser_id", "winner_name", "l
 
 
 def build_rankings(long, players, games):
-    """Latest top 20: overall (with rank range) and per surface."""
+    """Latest top 20: overall (with rank range) and per surface. Also return the full rank ranges."""
     latest = long["tourney_start"].max()
     frames = []
     for surface in [None, "Hard", "Clay", "Grass"]:
@@ -31,10 +37,18 @@ def build_rankings(long, players, games):
             "rating": d["rating"].round(), "matches_52w": d["matches_52w"],
             "last_tournament": d["last_start"], "note": d["note"]})
         if surface is None:
-            r = rank_range(games, d)
-            table["rank_low"], table["rank_high"] = r["low_5pct"].values, r["high_95pct"].values
+            ranges = rank_range(games, d)
+            table["rank_low"], table["rank_high"] = ranges["low_5pct"].values, ranges["high_95pct"].values
         frames.append(table)
-    return pd.concat(frames, ignore_index=True)
+    return pd.concat(frames, ignore_index=True), ranges.rename_axis("player_id").reset_index()
+
+
+def website_file(table, title, note, snapshot_date):
+    """Put a table in the format of the website files: a meta part and the rows."""
+    return {"meta": {"title": title, "snapshot_date": snapshot_date, "source": SITE_SOURCE,
+                     "licence": SITE_LICENCE, "credit": CREDIT, "note": note,
+                     "n_rows": len(table), "columns": list(table.columns)},
+            "rows": json.loads(table.to_json(orient="records"))}
 
 
 def build_calendar(con, year):
@@ -61,12 +75,13 @@ def export_all(db_path, folder):
         con.close()
 
     period = build_period(long, players, start, year).drop(columns=["source", "licence"])
+    rankings, ranges = build_rankings(long, players, games)
     tables = {
-        "elo_ranking": build_rankings(long, players, games),
+        "elo_ranking": rankings,
         f"elo_season_{year}": period,
         f"tournaments_{year}": calendar,
     }
-    for name, table in tables.items():
+    for name, table in {**tables, "elo_sensitivity": ranges}.items():
         found = FORBIDDEN & set(table.columns)
         if found:
             raise ValueError(f"{name} has match-level columns: {sorted(found)}")
@@ -75,6 +90,12 @@ def export_all(db_path, folder):
     folder.mkdir(parents=True, exist_ok=True)
     for name, table in tables.items():
         table.assign(source=CREDIT, licence=LICENCE).to_csv(folder / f"{name}.csv", index=False, encoding="utf-8")
+    sensitivity = website_file(
+        ranges, "Rank range across model variants",
+        "low_5pct to high_95pct is a spread of ranks across 100 model variants. It is not a confidence interval.",
+        long["tourney_start"].max())
+    (folder / "elo_sensitivity.json").write_text(
+        json.dumps(sensitivity, indent=2, ensure_ascii=False), encoding="utf-8")
     summary = {"matches": len(games), "season": year, "latest_tournament_start": long["tourney_start"].max(),
                "downloaded": downloaded, "source": CREDIT, "licence": LICENCE,
                "note": "rank_low and rank_high are a spread across model variants, not a confidence interval"}
