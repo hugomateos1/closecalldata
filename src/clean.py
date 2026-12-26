@@ -1,4 +1,4 @@
-"""Read the raw TML files and clean them (same rules as notebook 03).
+"""Read the raw TML files and clean them (the cleaning rules of the project).
 
 This file only reads. It never writes to data/ or to the database.
 Try it with:  python src/clean.py

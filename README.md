@@ -18,7 +18,14 @@ A database of the **conditions at each ATP tournament** (altitude, weather, ball
 
 ## Status
 
-Phase 1 (matches and expected performance) is done: the match database, a surface-adjusted Elo rating and ranking views are built. Phase 2 has started with a player-adjusted measure of how serve-friendly each tournament is. Venues, altitude, weather and balls come next. The database holds 71,561 ATP main-draw matches (2000-2026, TML files downloaded on 25/12/2026). This README is updated with each phase.
+Updated on 26/12/2026.
+
+- **Database:** 71,561 ATP main-draw singles matches, 2000-2026 (TML files downloaded on 26/12/2026). All tour-level events in scope are included, not only the 14 biggest ones.
+- **Weekly update:** one command, `python src/run_weekly.py`, downloads the data, cleans it, recalculates the Elo ratings, runs the checks and replaces the database. The analysis tables and charts are still updated by running the notebooks by hand.
+- **Editions table:** one row per tournament and year (1,734 editions), divided into three phases that say when each one joins the analysis: phase 1, Grand Slams, Masters 1000 and ATP Finals (369); phase 2, ATP 500 (304); phase 3, ATP 250 (1,061).
+- **Analysis:** serve advantage and altitude cover the 14 events listed under Scope, and weather covers the 12 outdoor ones. Venues, altitude and weather for the ATP 500 events come next.
+- **Court pace:** third-party values from courtspeed.com, marked "Educational use only". The table is private and is not published here.
+- **Website:** a separate project that runs only on a local computer. It is not published. TML's permission covers X and GitHub only, so a public website needs their confirmation first.
 
 ## Scope
 
@@ -61,8 +68,9 @@ Results can be grouped by tournament, court conditions, season, surface or playe
 | Data | Source | Licence / terms |
 | --- | --- | --- |
 | Matches and players | [TennisMyLife (TML) database](https://stats.tennismylife.org/tennis-match-database) | Non-commercial use only; commercial use needs TML's prior written permission. TML confirmed by email (2026-10-27) that aggregate statistics, charts and tables may be published on X and GitHub if the project stays non-commercial, the original CSV files and individual match records are not redistributed, and TML is credited. |
-| Historical weather (planned) | [Open-Meteo](https://open-meteo.com) | Free API for non-commercial use only; attribution required |
-| Altitude, balls, indoor or outdoor, notes | Collected by hand, each item with its source and date accessed | Own work |
+| Historical weather and altitude (model values at each venue's coordinates) | [Open-Meteo](https://open-meteo.com) | Free API for non-commercial use only; attribution required |
+| Court pace | [courtspeed.com](https://courtspeed.com/) | Marked "Educational use only"; kept private, not redistributed |
+| Venues and their coordinates, indoor or outdoor, notes (balls planned) | Collected by hand, each item with its source and date accessed | Own work |
 
 Everything calculated from the match data (Elo, serve advantage, profiles) is treated as non-commercial. Only aggregate statistics are published. The raw files, the database and individual match records are not.
 
@@ -79,19 +87,20 @@ This project is not affiliated with the ATP, the ITF or any tournament.
 closecalldata/
 ├── data/
 │   ├── raw/          # downloaded files, untouched (not published)
-│   ├── own/          # my own tables: tournaments, venues, balls, notes (with source and date)
+│   ├── own/          # my own tables: tournaments and venues (with source and date)
 │   └── db/           # SQLite database (not published)
 ├── notebooks/        # SQL analysis, Elo, form and charts
 ├── charts/           # aggregate charts, added after review
+├── docs/             # data guide (PDF)
 ├── src/              # weekly pipeline: python src/run_weekly.py
 └── README.md
 ```
 
 ## Data model (summary)
 
-Built so far: `matches`, `tournaments`, `players`, `editions` (one row per tournament and year), `elo_long`, and derived aggregate tables: `serve_advantage_by_year`, `serve_advantage_pooled`, `elo_ranking_snapshots` and `player_season_cards`.
+Built so far: `matches`, `tournaments`, `players`, `editions` (one row per tournament and year), `elo_long`, and derived aggregate tables: `serve_advantage_by_year`, `serve_advantage_pooled`, `elo_ranking_snapshots` and `player_season_cards`. Conditions for the same 14 events: `event_venues` (with altitude), `edition_weather` (outdoor events) and `court_pace` (private). The [data guide](docs/CloseCallData-data-guide.pdf) describes every table.
 
-Planned: `venues`, `weather`, `rankings`, `ball_notes`.
+Planned: `rankings`, `ball_notes`.
 
 Every table includes `source` and `licence` columns, and tables of my own are kept separate from third-party data.
 
@@ -99,10 +108,10 @@ Every table includes `source` and `licence` columns, and tables of my own are ke
 
 1. Setup: repository, environment and data download. *(done)*
 2. Matches and expected performance (Elo) in SQLite. *(done)*
-3. Venues, weather and estimated speed for the 14 tournaments. *(started: serve advantage built; venues, altitude and weather next)*
+3. Venues, altitude, weather and serve advantage for the 14 tournaments. *(done; balls pending)*
 4. Profiles by conditions and recent form.
-5. Web dashboard with selectors to group and mix.
-6. Extend to ATP 500 and 250.
+5. Website. *(local version only, in a separate project; not published)*
+6. Extend the conditions and analysis to ATP 500 (phase 2) and then ATP 250 (phase 3). *(their matches are already in the database)*
 
 ## Code licence
 

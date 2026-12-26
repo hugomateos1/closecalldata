@@ -72,7 +72,7 @@ def update_court_pace(path=CSV_PATH):
 def load_court_pace(db_path, path=CSV_PATH):
     """Load the values into a copy of the database.
 
-    finals_cpi becomes a view of court_pace, so notebooks 04 and 07 can still
+    finals_cpi becomes a view of court_pace, so notebook 04 can still
     use that name without keeping a second copy of the values.
     """
     table = pd.read_csv(path, dtype={"event_no": str})

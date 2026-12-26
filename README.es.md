@@ -18,7 +18,14 @@ Una base de datos de las **condiciones de cada torneo ATP** (altitud, clima, bol
 
 ## Estado
 
-La Fase 1 (partidos y rendimiento esperado) está terminada: la base de datos de partidos, un Elo ajustado por superficie y las vistas de ranking ya están construidos. La Fase 2 ha empezado con una medida, ajustada por jugador, de cuánto favorece cada torneo al saque. Sedes, altitud, clima y bolas vienen después. La base de datos contiene 71.561 partidos del cuadro principal de la ATP (2000-2026, archivos de TML descargados el 25/12/2026). Este README se actualiza con cada fase.
+Actualizado el 26/12/2026.
+
+- **Base de datos:** 71.561 partidos individuales del cuadro principal de la ATP, 2000-2026 (archivos de TML descargados el 26/12/2026). Incluye todos los torneos del circuito dentro del alcance, no solo los 14 más grandes.
+- **Actualización semanal:** un solo comando, `python src/run_weekly.py`, descarga los datos, los limpia, recalcula el Elo, pasa las comprobaciones y sustituye la base de datos. Las tablas de análisis y los gráficos todavía se actualizan ejecutando los notebooks a mano.
+- **Tabla de ediciones:** una fila por torneo y año (1.734 ediciones), dividida en tres fases que indican cuándo entra cada una en el análisis: fase 1, Grand Slams, Masters 1000 y ATP Finals (369); fase 2, ATP 500 (304); fase 3, ATP 250 (1.061).
+- **Análisis:** la ventaja al saque y la altitud cubren los 14 torneos indicados en Alcance, y el clima, los 12 que se juegan al aire libre. Lo siguiente son las sedes, la altitud y el clima de los ATP 500.
+- **Velocidad de pista:** valores de terceros de courtspeed.com, marcados como "Educational use only" (solo uso educativo). La tabla es privada y no se publica aquí.
+- **Web:** un proyecto aparte que solo funciona en un ordenador local. No está publicada. El permiso de TML cubre solo X y GitHub, así que una web pública necesita antes su confirmación.
 
 ## Alcance
 
@@ -61,8 +68,9 @@ Los resultados se pueden agrupar por torneo, condiciones de pista, temporada, su
 | Dato | Fuente | Licencia / condiciones |
 | --- | --- | --- |
 | Partidos y jugadores | [Base de datos de TennisMyLife (TML)](https://stats.tennismylife.org/tennis-match-database) | Solo uso no comercial; el uso comercial requiere permiso previo y por escrito de TML. TML confirmó por correo (2026-10-27) que se pueden publicar estadísticas agregadas, gráficos y tablas en X y GitHub si el proyecto sigue siendo no comercial, no se redistribuyen los CSV originales ni los registros de partidos individuales, y se acredita a TML. |
-| Clima histórico (previsto) | [Open-Meteo](https://open-meteo.com) | API gratuita solo para uso no comercial; atribución obligatoria |
-| Altitud, bolas, cubierta o exterior, notas | Anotado a mano, cada dato con su fuente y fecha de consulta | Propio |
+| Clima histórico y altitud (valores de modelo en las coordenadas de cada sede) | [Open-Meteo](https://open-meteo.com) | API gratuita solo para uso no comercial; atribución obligatoria |
+| Velocidad de pista | [courtspeed.com](https://courtspeed.com/) | Marcada como "Educational use only" (solo uso educativo); se mantiene privada y no se redistribuye |
+| Sedes y sus coordenadas, cubierta o exterior, notas (bolas, previsto) | Anotado a mano, cada dato con su fuente y fecha de consulta | Propio |
 
 Todo lo calculado con los datos de partidos (Elo, ventaja al saque, perfiles) se trata como no comercial. Solo se publican estadísticas agregadas. Los archivos en bruto, la base de datos y los registros de partidos individuales no se publican.
 
@@ -79,29 +87,31 @@ Este proyecto no está afiliado a la ATP, a la ITF ni a ningún torneo.
 closecalldata/
 ├── data/
 │   ├── raw/          # archivos descargados, sin tocar (no se publican)
-│   ├── own/          # tablas propias: torneos, sedes, bolas, notas (con fuente y fecha)
+│   ├── own/          # tablas propias: torneos y sedes (con fuente y fecha)
 │   └── db/           # base de datos SQLite (no se publica)
 ├── notebooks/        # análisis SQL, Elo, forma y gráficos
 ├── charts/           # gráficos agregados, se añaden tras revisarlos
+├── docs/             # guía de datos (PDF, en inglés)
 ├── src/              # proceso semanal: python src/run_weekly.py
 └── README.md
 ```
 
 ## Modelo de datos (resumen)
 
-Construidas hasta ahora: `matches`, `tournaments`, `players`, `editions` (una fila por torneo y año), `elo_long` y tablas agregadas derivadas: `serve_advantage_by_year`, `serve_advantage_pooled`, `elo_ranking_snapshots` y `player_season_cards`.
+Construidas hasta ahora: `matches`, `tournaments`, `players`, `editions` (una fila por torneo y año), `elo_long` y tablas agregadas derivadas: `serve_advantage_by_year`, `serve_advantage_pooled`, `elo_ranking_snapshots` y `player_season_cards`. Condiciones de los mismos 14 torneos: `event_venues` (con altitud), `edition_weather` (torneos al aire libre) y `court_pace` (privada). La [guía de datos](docs/CloseCallData-data-guide.pdf) describe todas las tablas.
 
-Previstas: `venues`, `weather`, `rankings`, `ball_notes`.
+Previstas: `rankings`, `ball_notes`.
+
 Cada tabla incluye las columnas `source` y `licence`, y las tablas propias se mantienen separadas de los datos de terceros.
 
 ## Hoja de ruta
 
 1. Preparación: repositorio, entorno y descarga de datos. *(hecho)*
 2. Partidos y rendimiento esperado (Elo) en SQLite. *(hecho)*
-3. Sedes, clima y velocidad estimada de los 14 torneos. *(empezado: ventaja al saque construida; sedes, altitud y clima a continuación)*
+3. Sedes, altitud, clima y ventaja al saque de los 14 torneos. *(hecho; faltan las bolas)*
 4. Perfiles por condiciones y forma reciente.
-5. Panel web con selectores para agrupar y mezclar.
-6. Ampliar a ATP 500 y 250.
+5. Web. *(solo versión local, en un proyecto aparte; no publicada)*
+6. Ampliar las condiciones y el análisis a los ATP 500 (fase 2) y después a los ATP 250 (fase 3). *(sus partidos ya están en la base de datos)*
 
 ## Licencia del código
 
