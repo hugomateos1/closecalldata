@@ -1,6 +1,7 @@
 """Save the weekly results as small files with aggregates only.
 
-The CSV files are for us. elo_sensitivity.json has the format the website reads.
+The CSV files are for us. elo_sensitivity.json and elo_history.json have the
+format the website reads.
 
 Example:  python src/export.py path/to/database.db path/to/folder
 """
@@ -11,7 +12,7 @@ from pathlib import Path
 import pandas as pd
 
 from checks import open_read_only
-from elo import build_period, rank_range, ranking, read_games
+from elo import build_history, build_period, rank_range, ranking, read_games
 
 CREDIT = "Data source: TennisMyLife — https://stats.tennismylife.org"
 LICENCE = "Derived aggregate; non-commercial, see data/Sources.md"
@@ -70,18 +71,22 @@ def export_all(db_path, folder):
         year = int(games["file_year"].max())
         start = games.loc[games["file_year"] == year, "tourney_start"].min()
         calendar = build_calendar(con, year)
+        finished = pd.read_sql("""
+            SELECT m.match_id, e.last_match FROM matches m JOIN editions e ON e.tourney_id = m.tourney_id
+        """, con).set_index("match_id")["last_match"]
         downloaded = con.execute("SELECT MAX(downloaded) FROM matches").fetchone()[0]
     finally:
         con.close()
 
     period = build_period(long, players, start, year).drop(columns=["source", "licence"])
     rankings, ranges = build_rankings(long, players, games)
+    history = build_history(long, players, finished, until=downloaded)
     tables = {
         "elo_ranking": rankings,
         f"elo_season_{year}": period,
         f"tournaments_{year}": calendar,
     }
-    for name, table in {**tables, "elo_sensitivity": ranges}.items():
+    for name, table in {**tables, "elo_sensitivity": ranges, "elo_history": history}.items():
         found = FORBIDDEN & set(table.columns)
         if found:
             raise ValueError(f"{name} has match-level columns: {sorted(found)}")
@@ -96,6 +101,12 @@ def export_all(db_path, folder):
         long["tourney_start"].max())
     (folder / "elo_sensitivity.json").write_text(
         json.dumps(sensitivity, indent=2, ensure_ascii=False), encoding="utf-8")
+    past = website_file(
+        history, "Elo ranking at the end of each month",
+        "Top 20 at each month end, counting only tournaments that had finished. Recalculated every week with the "
+        "current data and method, so past values can change a little. Not the official ATP ranking.",
+        history["as_of"].max())
+    (folder / "elo_history.json").write_text(json.dumps(past, ensure_ascii=False), encoding="utf-8")
     summary = {"matches": len(games), "season": year, "latest_tournament_start": long["tourney_start"].max(),
                "downloaded": downloaded, "source": CREDIT, "licence": LICENCE,
                "note": "rank_low and rank_high are a spread across model variants, not a confidence interval"}

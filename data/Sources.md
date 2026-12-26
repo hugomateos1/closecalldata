@@ -25,3 +25,4 @@ This file records where each file came from so the work can be reproduced.
 
 - Weather: Open-Meteo historical weather API (open-meteo.com, CC BY 4.0, non-commercial use), consulted 2026-11-07; model data at each venue's coordinates, used per edition of the outdoor events.
 - Court pace: Court Pace Index values from courtspeed.com ("Educational use only"), the only source used, last consulted 2026-12-26 (107 values, 2012-2026). The table is kept private and is not redistributed. It replaces the values collected by hand from several articles.
+- ATP 500 venues (data/own/venues_500.csv): own table, consulted 2026-12-26. Venues and coordinates come mainly from Wikipedia; nine rows also cite a tournament, city, tourism or press page. Each row lists its sources.

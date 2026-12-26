@@ -1,19 +1,22 @@
 tournament,year_from,year_to,years,venue,city,country,latitude,longitude,altitude_source,source,date_consulted,doubtful,notes
-Acapulco,2015,2026,all,,,,,,,,,,
-Astana,2022,2022,all,,,,,,,,,,
-Barcelona,2015,2026,all,,,,,,,,,,No edition in our data: 2020
-Basel,2015,2026,all,,,,,,,,,,No edition in our data: 2020 2021
-Beijing,2015,2026,all,,,,,,,,,,No edition in our data: 2020 2021 2022
-Dallas,2025,2026,all,,,,,,,,,,
-Doha,2025,2026,all,,,,,,,,,,
-Dubai,2015,2026,all,,,,,,,,,,
-Halle,2015,2026,all,,,,,,,,,,No edition in our data: 2020
-Hamburg,2015,2026,all,,,,,,,,,,
-Munich,2025,2026,all,,,,,,,,,,
-Queen's Club,2015,2026,all,,,,,,,,,,No edition in our data: 2020
-Rio de Janeiro,2015,2026,all,,,,,,,,,,No edition in our data: 2021
-Rotterdam,2015,2026,all,,,,,,,,,,
-St. Petersburg,2020,2020,all,,,,,,,,,,
-Tokyo,2015,2026,all,,,,,,,,,,No edition in our data: 2020 2021
-Vienna,2015,2026,all,,,,,,,,,,
-Washington,2015,2026,all,,,,,,,,,,No edition in our data: 2020
+Acapulco,2015,2021,all,Princess Mundo Imperial (Fairmont Acapulco Princess),Acapulco,Mexico,16.7884,-99.814,,https://en.wikipedia.org/wiki/Hotel_Princess_Mundo_Imperial ; https://en.wikipedia.org/wiki/Mexican_Open_(tennis),2026-12-26,no,Coordinates of the hotel that has the courts
+Acapulco,2022,2026,all,Arena GNP Seguros,Acapulco,Mexico,16.7991,-99.8229,,https://en.wikipedia.org/wiki/Arena_GNP_Seguros ; https://en.wikipedia.org/wiki/Mexican_Open_(tennis) ; https://expansion.mx/vida-arte/2022/01/26/el-abierto-mexicano-de-tenis-inaugura-nueva-sede-en-acapulco,2026-12-26,no,
+Astana,2022,2022,all,Daulet National Tennis Centre,Astana,Kazakhstan,51.152365,71.420161,,https://en.wikipedia.org/wiki/Daulet_National_Tennis_Centre ; https://en.wikipedia.org/wiki/2022_Astana_Open,2026-12-26,no,
+Barcelona,2015,2026,all,Real Club de Tenis Barcelona,Barcelona,Spain,41.3928,2.1176,,https://en.wikipedia.org/wiki/Real_Club_de_Tenis_Barcelona ; https://en.wikipedia.org/wiki/Barcelona_Open_(tennis),2026-12-26,no,No edition in our data: 2020
+Basel,2015,2026,all,St. Jakobshalle,Basel,Switzerland,47.539722,7.618611,,https://en.wikipedia.org/wiki/St._Jakobshalle ; https://en.wikipedia.org/wiki/Swiss_Indoors ; https://www.bs.ch/medienmitteilungen/bvd/2018-eroeffnung-der-sanierten-st-jakobshalle-basel,2026-12-26,no,No edition in our data: 2020 2021
+Beijing,2015,2026,all,National Tennis Center,Beijing,China,40.019133,116.373456,,https://en.wikipedia.org/wiki/China_National_Tennis_Center ; https://en.wikipedia.org/wiki/China_Open_(tennis) ; https://www.thatsmags.com/gba/post/39525/everything-you-need-to-know-about-the-2025-china-open-in-beijing,2026-12-26,no,No edition in our data: 2020 2021 2022
+Dallas,2025,2026,all,Ford Center at The Star,Frisco,United States,33.1105,-96.8281,,https://en.wikipedia.org/wiki/Ford_Center_at_The_Star ; https://en.wikipedia.org/wiki/2025_Dallas_Open ; https://en.wikipedia.org/wiki/2026_Dallas_Open ; https://www.visitfrisco.com/press-room/dallas-open-moves-to-dallas-cowboys-headquarters-frisco,2026-12-26,no,In Frisco; billed as Dallas
+Doha,2025,2026,all,Khalifa International Tennis and Squash Complex,Doha,Qatar,25.312378,51.51445,,https://en.wikipedia.org/wiki/Khalifa_International_Tennis_and_Squash_Complex ; https://en.wikipedia.org/wiki/ATP_Qatar_Open ; https://visitqatar.com/intl-en/about-qatar/sport/atp-tennis/2026-qatar-exxonmobil-open,2026-12-26,no,
+Dubai,2015,2026,all,Dubai Duty Free Tennis Stadium (Aviation Club Tennis Centre),Dubai,United Arab Emirates,25.242869,55.3425,,https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Stadium ; https://en.wikipedia.org/wiki/Dubai_Tennis_Championships,2026-12-26,no,
+Halle,2015,2026,all,Heristo Arena (formerly OWL Arena),Halle (Westfalen),Germany,52.063056,8.348889,,https://en.wikipedia.org/wiki/Heristo_Arena ; https://en.wikipedia.org/wiki/Halle_Open ; https://www.terrawortmann-open.de/en/service/heristo-arena/,2026-12-26,no,No edition in our data: 2020
+Hamburg,2015,2026,all,Am Rothenbaum,Hamburg,Germany,53.573889,9.991667,,https://en.wikipedia.org/wiki/Am_Rothenbaum ; https://en.wikipedia.org/wiki/Hamburg_Open,2026-12-26,no,
+Munich,2025,2026,all,MTTC Iphitos,Munich,Germany,48.185278,11.615278,,https://de.wikipedia.org/wiki/MTTC_Iphitos ; https://en.wikipedia.org/wiki/Bavarian_International_Tennis_Championships,2026-12-26,no,Coordinates from the German Wikipedia; there is no English page
+Queen's Club,2015,2026,all,The Queen's Club,London,United Kingdom,51.4875,-0.211667,,https://en.wikipedia.org/wiki/Queen's_Club ; https://en.wikipedia.org/wiki/Queen's_Club_Championships,2026-12-26,no,No edition in our data: 2020
+Rio de Janeiro,2015,2026,all,Jockey Club Brasileiro,Rio de Janeiro,Brazil,-22.973231,-43.221921,,https://en.wikipedia.org/wiki/Hip%C3%B3dromo_da_G%C3%A1vea ; https://en.wikipedia.org/wiki/Rio_Open ; https://rioopen.com/en/the-venue,2026-12-26,yes,No edition in our data: 2021. Coordinates of the club's racecourse and not of the courts
+Rotterdam,2015,2026,all,Rotterdam Ahoy,Rotterdam,Netherlands,51.882778,4.488056,,https://en.wikipedia.org/wiki/Rotterdam_Ahoy ; https://en.wikipedia.org/wiki/Rotterdam_Open,2026-12-26,no,
+St. Petersburg,2020,2020,all,Sibur Arena (now KSK Arena),St. Petersburg,Russia,59.9715,30.2267,,https://en.wikipedia.org/wiki/KSK_Arena ; https://en.wikipedia.org/wiki/2020_St._Petersburg_Open,2026-12-26,no,
+Tokyo,2015,2017,all,Ariake Coliseum,Tokyo,Japan,35.6364,139.7903,,https://en.wikipedia.org/wiki/Ariake_Coliseum ; https://en.wikipedia.org/wiki/Japan_Open_(tennis),2026-12-26,no,
+Tokyo,2018,2018,all,Musashino Forest Sport Plaza,Tokyo,Japan,35.66604,139.522407,,https://en.wikipedia.org/wiki/Musashino_Forest_Sport_Plaza ; https://en.wikipedia.org/wiki/2018_Rakuten_Japan_Open_Tennis_Championships,2026-12-26,no,One year only: Ariake Coliseum was being renovated. Played indoors; TML marks it as outdoor
+Tokyo,2019,2026,all,Ariake Coliseum,Tokyo,Japan,35.6364,139.7903,,https://en.wikipedia.org/wiki/Ariake_Coliseum ; https://en.wikipedia.org/wiki/Japan_Open_(tennis),2026-12-26,no,No edition in our data: 2020 2021
+Vienna,2015,2026,all,Wiener Stadthalle,Vienna,Austria,48.201944,16.332778,,https://en.wikipedia.org/wiki/Wiener_Stadthalle ; https://en.wikipedia.org/wiki/Vienna_Open ; https://events.wien.info/en/siu/erste-bank-open-2025,2026-12-26,no,Main venue; second match court in the Marx-Halle from 2025
+Washington,2015,2026,all,William H.G. FitzGerald Tennis Center,Washington,United States,38.954415,-77.037352,,https://en.wikipedia.org/wiki/William_H.G._FitzGerald_Tennis_Center ; https://en.wikipedia.org/wiki/Washington_DC_Open ; https://wjla.com/sports/content/dc-open-gets-underway-at-the-rock-creek-park-tennis-center,2026-12-26,no,No edition in our data: 2020

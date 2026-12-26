@@ -198,6 +198,25 @@ def build_period(long, players, start, year, min_in_period=10, top=15):
         computed_on=pd.Timestamp.today().strftime("%Y-%m-%d"))
 
 
+def build_history(long, players, finished, until, first_year=FIRST_RANKING_YEAR):
+    """Top 20 at the end of every month.
+
+    finished gives the last match date of each match's tournament (index: match_id).
+    A tournament counts only from the month in which it ended, so no month uses later results.
+    """
+    ended = long["match_id"].map(finished)
+    if ended.isna().any():
+        raise ValueError("Some matches have no tournament end date")
+    frames = []
+    for month_end in pd.date_range(f"{first_year}-01-31", until, freq="ME").strftime("%Y-%m-%d"):
+        d = ranking(long[ended <= month_end], players, month_end)
+        frames.append(pd.DataFrame({
+            "as_of": month_end, "rank": d["rank"], "player_id": d["player_id"], "name": d["name"],
+            "elo": d["rating"].round().astype(int), "matches_52w": d["matches_52w"],
+            "matches_total": d["matches_total"], "last_start": d["last_start"], "note": d["note"]}))
+    return pd.concat(frames, ignore_index=True)
+
+
 def rank_range(games, top_players, runs=100, seed=2026):
     """Spread of each rank across model variants. This is NOT a confidence interval.
 
